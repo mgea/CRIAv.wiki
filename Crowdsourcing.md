@@ -1,4 +1,5 @@
-Crowdsourcing
+# Crowdsourcing
+
 El concepto de intercreatividad es un concepto clave desarrollado en la teoría por Tim Berners-Lee (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. “Deberíamos ser capaces de encontrar cualquier tipo de documento en la Web, sino también de crear cualquier clase de documento fácilmente. Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. La intercreatividad es el proceso de hacer cosas o resolver problemas juntos”. (Cobo, PlanetaWeb 2.0)
 
 Crowdsourcing
@@ -13,10 +14,10 @@ Crowdsourcing Journalism: “My readers know more than I do, and that’s a good
 Crowdsourcing como estrategia creativa
 Consiste en diseñar procesos de colaboración en masa bajo los principios de las dinámicas de software libre:
 
-Transparencia
-Colaboración
-Participación
-Libertad
+* Transparencia
+* Colaboración
+* Participación
+* Libertad
 
 
 The JohnnyCashProject, Chris Milk 2012
