@@ -41,6 +41,9 @@ Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites
 
 El crecimiento del Universo Digital se expande de forma exponencial por el crecimiento de los datos según [informe DataAge 25](https://github.com/mgea/CRIAv/blob/main/1B-SociedadDigital) (IDC, 2025)
 
+![almacena|100](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
+
+
 * Estimación datos 2024 - > 147 ZB
 * Se producen 0.4 Zettabytes cada día (1ZB = 1.000.000.000TB) https://explodingtopics.com/blog/data-generated-per-day
 * La Humanidad había creado hasta 2003 una cantidad equivalente a 5 Exabytes (Eric Schmidt, CEO de Google, 2011) y esa cifra, cuando lo dijo, se generaba en 2 días. https://blog.rjmetrics.com/2011/02/07/eric-schmidts-5-exabytes-quote-is-a-load-of-crap/
