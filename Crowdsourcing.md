@@ -4,10 +4,12 @@ El concepto de intercreatividad es un concepto clave desarrollado en la teoría 
 Crowdsourcing
 Origen del término es de Jeff Howe en "The rise of Crowsourcing", Wired, 2006
 
-"El Crowdsourcing es el acto de aceptar un trabajo tradicionalmente realizado por un agente designado (por lo general un empleado) y subcontratarlo a un grupo de personas indefinido y generalmente grande en una convocatoria abierta, por lo general a través de Internet" (Jeff Howe, 2006)
-“Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity" (Brabham, 2013)
-“Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
+* "El Crowdsourcing es el acto de aceptar un trabajo tradicionalmente realizado por un agente designado (por lo general un empleado) y subcontratarlo a un grupo de personas indefinido y generalmente grande en una convocatoria abierta, por lo general a través de Internet" (Jeff Howe, 2006)
+
+* “Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity" (Brabham, 2013)
+* “Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
 Crowdsourcing Journalism: “My readers know more than I do, and that’s a good thing” (Dan Gillmor, 2004)
+
 Crowdsourcing como estrategia creativa
 Consiste en diseñar procesos de colaboración en masa bajo los principios de las dinámicas de software libre:
 
