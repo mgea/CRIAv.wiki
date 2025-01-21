@@ -41,7 +41,10 @@ Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites
 
 El crecimiento del Universo Digital se expande de forma exponencial por el crecimiento de los datos según [informe DataAge 25](https://github.com/mgea/CRIAv/blob/main/1B-SociedadDigital) (IDC, 2025)
 
-![almacena|100](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
+Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores se van duplicando cada 2 años (su potencia de cálculo) 
+
+![|250](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
+![|250](https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg)
 
 
 * Estimación datos 2024 - > 147 ZB
