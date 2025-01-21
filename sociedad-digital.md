@@ -1,12 +1,15 @@
 1B Sociedad Digital = Identidad digital
 
-## ECOSISTEMA DIGITAL 
+## Ecosistema Digital
 
 PANORAMA ACTUAL... 2025
 
 [We are social: 5 billion social media users](https://wearesocial.com/es/blog/2024/01/digital-2024-5-billiones-de-usuarios-en-social-media/) (We Are Social, 2024)
 * Los usuarios activos en redes sociales superado los 5 billones, 62,3% de la población mundial
 * Instagram es la RRSS favorita, y TikTok la que se pasa más tiempo conectado
+
+
+## Generaciones de la era digital
 
 Las 6 generaciones de la era digital: [Somos la generación de Internet](https://cdn5.icemd.com/app/uploads/2018/12/Estudio_6-generaciones-de-la-era-digital-.pdf) (icemd, 2017)
 * Generación Silenciosa (1925 y 1944)
@@ -16,7 +19,7 @@ Las 6 generaciones de la era digital: [Somos la generación de Internet](https:/
 * Z (2001 y 2011)
 * Alpha (2012- actualidad)
 
-
+## Volumen de datos digitales y consumo
 
 Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites/ontsi/files/2020-11/InformeAnualLaSociedadEnRed2019Ed2020.pdf) (ontsi, 2024)
 * España es el quinto país de la UE con mejor conectividad
@@ -37,7 +40,7 @@ VolumenDatos Statista
 Internet en un minuto: https://localiq.com/blog/what-happens-in-an-internet-minute/
 internet minute statistics - infographic|300
 
-### PIONEROS Y VISIONARIOS
+### Pioneros y visionarios
 
 A* lan Turing (1912-1954) creador de la máquina de Turing, precursor de las computadoras
 * Ivan E. Sutherland - Sketchpad (1963) un prototipo que permite diseñar imágenes interactivas en una pantalla usando un lápiz óptico. https://instadeq.com/blog/posts/no-code-history-sketchpad-a-man-machine-graphical-communication-system-1963/
