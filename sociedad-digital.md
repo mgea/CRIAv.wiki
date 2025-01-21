@@ -41,12 +41,6 @@ Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites
 
 El crecimiento del Universo Digital se expande de forma exponencial por el crecimiento de los datos según [informe DataAge 25](https://github.com/mgea/CRIAv/blob/main/1B-SociedadDigital) (IDC, 2025)
 
-Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores se van duplicando cada 2 años (su potencia de cálculo) 
-
-![|250](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
-![|250](https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg)
-
-
 * Estimación datos 2024 - > 147 ZB
 * Se producen 0.4 Zettabytes cada día (1ZB = 1.000.000.000TB) https://explodingtopics.com/blog/data-generated-per-day
 * La Humanidad había creado hasta 2003 una cantidad equivalente a 5 Exabytes (Eric Schmidt, CEO de Google, 2011) y esa cifra, cuando lo dijo, se generaba en 2 días. https://blog.rjmetrics.com/2011/02/07/eric-schmidts-5-exabytes-quote-is-a-load-of-crap/
@@ -56,6 +50,12 @@ VolumenDatos Statista
 Internet en un minuto: https://localiq.com/blog/what-happens-in-an-internet-minute/
 internet minute statistics - infographic|300
 
+Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores se van duplicando cada 2 años (su potencia de cálculo) 
+
+![|250](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
+![|250](https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg)
+
+Los tiempos aquí y ahora ya no se miden como acostumbramos sino que la rapidez exponencial de las tecnologías y sus avances será tal, que en poco tiempo el conocimiento, la tecnología que la sustenta, las leyes que las protegen y casi hasta las personas, se vuelven obsoletas. Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
 
 ## Referencias
 
