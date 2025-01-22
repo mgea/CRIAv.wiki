@@ -18,7 +18,24 @@ Consiste en diseñar procesos de colaboración en masa bajo los principios de la
 > * Participación
 > * Libertad
 
+
+## Tipos de crowdsourcing 
+
+Estos modelos de colaboración masiva pueden tener muchas formas de producirse, pero podemos destacar por su relevancia para fomentar la creatividad las siguientes estrategias:
+
+* Co-creación(**Crowdcreation**): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de *pioneros por pares* formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
+
+* Financiación colectiva (**Crowdfunding**): Invertir con pequeñas cantidades de dinero para lanzar un producto o idea, y se ofrece alguna recompensa a cambio. Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como *Goteo* (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
+
+
+
 ## Casos de Crowdsourcing creativos 
+
+
+Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) http://www.ljudmila.org/~vuk/   http://easylife.org/netart/ https://sites.rhizome.org/surfclubs/
+
+
+
 
 ![JonhyCashProject|150](https://camo.githubusercontent.com/2f523415a3c9f6f8dce38d67d647ec1c137bd0d17494f25e3c046301dbc7595f/68747470733a2f2f69302e77702e636f6d2f696d67732e68697065727465787475616c2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031302f31312f4a6f686e6e794361736850726f6a6563742e6a70673f6669743d343030253243333730267175616c6974793d35302673747269703d616c6c2673736c3d31)
 
