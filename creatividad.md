@@ -1,4 +1,3 @@
-Creatividad
 
 La creatividad es un proceso
 
