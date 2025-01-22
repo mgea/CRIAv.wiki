@@ -1,9 +1,9 @@
 Welcome to the CRIAv wiki!
 
-## Apuntes asignatura Creatividad e Innovación audiovisual-B
+Apuntes asignatura Creatividad e Innovación audiovisual-B
 
 
-### Apuntes 1B Sociedad digital / Cultura audiovisual
+### 1B Sociedad digital / Cultura audiovisual
 
 Construcción de la Identidad digital y comunidades online. Creatividad y producción sobre redes sociales. Metodología de producción crowdsourcing.
 
@@ -12,7 +12,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 * [[crowdsourcing]] Produccción mediante crowdsourcing
 
 
-### Apuntes 2B Ideación y producción digital en la red 
+### 2B Ideación y producción digital en la red 
 
 2B Ideación, prototipado e interactividad. Producción de contenidos digitales en la red. 
 
@@ -21,7 +21,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 * [[interacción]]
 
 
-### Apuntes 3B Sociedad digital / Cultura audiovisual
+### 3B Sociedad digital / Cultura audiovisual
 
 3B Arte digital. Narrativas interactivas. Mundos virtuales. Realidad aumentada. Formatos de entretenimiento digital 
 
@@ -32,8 +32,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 * [[transmedia]]
 
 
-
-### Apuntes 4B Aspectos legales y de accesibilidad
+### 4B Aspectos legales y de accesibilidad
 
 4B Normativas y Licencias Creative Commons. Modelos de distribución digital
 
@@ -45,11 +44,4 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 
 
 
-
-
-
-
----
-
-CCBYNCSA M.Gea 
 
