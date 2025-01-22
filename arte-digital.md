@@ -5,6 +5,12 @@ El arte digital engloba una serie de disciplinas creativas en las que se utiliza
 Rama Hoetzlein art theory map (2011)  - https://ramakarl.com/artmap/
 
 
+Influencias: 
+
+![](https://github.com/mgea/CRIAv/blob/main/imgs/arte20_influencias.png)
+
+
+
 
 
 ## PostFotografía
