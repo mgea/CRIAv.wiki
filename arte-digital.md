@@ -19,7 +19,7 @@ Joan Foncuberta (2016) nos habla de el cambio que se ha producido en la fotograf
 
 
 
-BIBLIOGRAFIA
+Bibliografía
 --------
 
 
