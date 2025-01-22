@@ -1,4 +1,4 @@
-![|75](https://github.com/mgea/CRIAv/blob/main/logo_criav150.png)
+![|75](https://github.com/mgea/CRIAv/blob/main/logo_criav75.png)
 
 Creatividad e Innovación Audiovisual-B 
 
