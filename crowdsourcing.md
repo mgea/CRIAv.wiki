@@ -32,7 +32,10 @@ Estos modelos de colaboración masiva pueden tener muchas formas de producirse, 
 ## Casos de Crowdsourcing creativos 
 
 
-Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) http://www.ljudmila.org/~vuk/   http://easylife.org/netart/ https://sites.rhizome.org/surfclubs/
+Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) 
+* Vuk Cosic http://www.ljudmila.org/~vuk/   
+* [Natalie Bookchin](http://www.calarts.edu/~bookchin) http://easylife.org/netart/ 
+* **Internet Surfing Club** https://sites.rhizome.org/surfclubs/
 
 
 
