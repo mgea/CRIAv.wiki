@@ -2,7 +2,7 @@ El arte digital engloba una serie de disciplinas creativas en las que se utiliza
 
 ![art_theory_map_900](https://ramakarl.com/imgs/page_artmap_900.png)
 
-https://ramakarl.com/artmap/
+Rama Hoetzlein art theory map (2011)  - https://ramakarl.com/artmap/
 
 
 
