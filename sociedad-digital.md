@@ -57,6 +57,8 @@ Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores
 
 Los tiempos aquí y ahora ya no se miden como acostumbramos sino que la rapidez exponencial de las tecnologías y sus avances será tal, que en poco tiempo el conocimiento, la tecnología que la sustenta, las leyes que las protegen y casi hasta las personas, se vuelven obsoletas. Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
 
+Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
+
 ## Referencias
 
 * We Are Social (2024). “Digital 2024: 5 Billones de usuarios en Social Media”. Recuperado de: https://wearesocial.com/es/blog/2024/01/digital-2024-5-billiones-de-usuarios-en-social-media/
