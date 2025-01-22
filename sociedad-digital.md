@@ -4,6 +4,8 @@
 
 PANORAMA ACTUAL... 2025
 
+> “Una sociedad red es aquella cuya estructura social  está compuesta de redes potenciadas por tecnologías digitales de la comunicación y la información basadas en la microelectrónica“ Manuel Castells, 2001
+
 [We are social: 5 billion social media users](https://wearesocial.com/es/blog/2024/01/digital-2024-5-billiones-de-usuarios-en-social-media/) (We Are Social, 2024)
 * Los usuarios activos en redes sociales superado los 5 billones, 62,3% de la población mundial
 * Instagram es la RRSS favorita, y TikTok la que se pasa más tiempo conectado
@@ -55,7 +57,24 @@ Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores
 ![|250](https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg)
 ![|250](https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg)
 
-Los tiempos aquí y ahora ya no se miden como acostumbramos sino que la rapidez exponencial de las tecnologías y sus avances será tal, que en poco tiempo el conocimiento, la tecnología que la sustenta, las leyes que las protegen y casi hasta las personas, se vuelven obsoletas. Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
+
+
+## Consecuencias / Visiones
+
+> El mundo ya no es analógico, sino digital, y por tanto, debemos reflexionar sobre la diferencia que existe entre bits y átomos..."
+(Being Digital 1994, Nicholas Negroponte)
+
+> “Modernidad líquida representa la creciente convicción de que el cambio es lo único permanente y la única incerteza. La vida moderna puede adquirir diversas formas, pero lo que tiene en común es precisamente esa fragilidad, esa temporalidad, la vulnerabilidad y la inclinación al cambio constante” (Zygmunt Bauman , 1925)
+
+Citas: https://codepen.io/mediaUX/pen/GRabeQL
+
+
+
+
+* Los tiempos aquí y ahora ya no se miden como acostumbramos sino que la rapidez exponencial de las tecnologías y sus avances será tal, que en poco tiempo el conocimiento, la tecnología que la sustenta, las leyes que las protegen y casi hasta las personas, se vuelven obsoletas. Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
+
+
+
 
 Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
 
