@@ -41,7 +41,7 @@ Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites
 * El teléfono móvil es el dispositivo más utilizado para acceder a Internet
 
 
-El crecimiento del Universo Digital se expande de forma exponencial por el crecimiento de los datos según [informe DataAge 25](https://github.com/mgea/CRIAv/blob/main/1B-SociedadDigital) (IDC, 2025)
+El crecimiento del **Universo Digital se expande de forma exponencial** por el crecimiento de los datos según [informe DataAge 25](https://github.com/mgea/CRIAv/blob/main/1B-SociedadDigital) (IDC, 2025)
 
 * Estimación datos 2024 - > 147 ZB
 * Se producen 0.4 Zettabytes cada día (1ZB = 1.000.000.000TB) https://explodingtopics.com/blog/data-generated-per-day
