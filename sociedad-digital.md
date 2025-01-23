@@ -13,7 +13,7 @@ PANORAMA ACTUAL... 2025
 ### Pioneros y visionarios
 
 * **Alan Turing** (1912-1954) creador de la máquina de Turing, precursor de las computadoras
-* **Ivan E. Sutherland **- Sketchpad (1963) un prototipo que permite diseñar imágenes interactivas en una pantalla usando un lápiz óptico. https://instadeq.com/blog/posts/no-code-history-sketchpad-a-man-machine-graphical-communication-system-1963/
+* **Ivan E. Sutherland** - Sketchpad (1963) un prototipo que permite diseñar imágenes interactivas en una pantalla usando un lápiz óptico. https://instadeq.com/blog/posts/no-code-history-sketchpad-a-man-machine-graphical-communication-system-1963/
 * **Douglas Engelbart** - Diseña el mouse (1965) presentado en lo que se denominó "The mother of all demos" https://en.wikipedia.org/wiki/The_Mother_of_All_Demos
 * **Alan Kay** - Dynabook (1977) precursor de las tablets actuales
 * **Tim Berners-Lee** (1989) Inventor de la Web https://webfoundation.org/about/vision/history-of-the-web/
