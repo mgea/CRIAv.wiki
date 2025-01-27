@@ -18,6 +18,7 @@ PANORAMA ACTUAL... 2025
 * **Alan Kay** - Dynabook (1977) precursor de las tablets actuales. [TedTAlk 2008: A powerful idea about ideas](https://www.ted.com/talks/alan_kay_a_powerful_idea_about_ideas?subtitle=es) 
 * **Tim Berners-Lee** (1989) Inventor de la Web https://webfoundation.org/about/vision/history-of-the-web/
 * * Creador de la primera página web: https://info.cern.ch/
+* * [TED Talk, The next Web, 2009] (https://www.ted.com/talks/tim_berners_lee_the_next_web?subtitle=es)
 * **Lev Manovich** (1999) El lenguaje de los nuevos medios
 
 
