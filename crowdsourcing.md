@@ -69,6 +69,11 @@ Formas:
 
 * [Brabham](https://wtf.tw/ref/brabham.pdf) Brabham, Daren (2013) Crowdsourcing, Massachusetts Institute of Technology
 
+
+* [Alberich]  Jordi Alberich, Antoni Roig(2008)Creación y producción audiovisual colaborativa.
+Implicaciones sociales y culturales del uso de software libre
+y recursos audiovisuales de código abierto, UOC papers n.º 7, 2008, ISSN 1885-1541  https://www.uoc.edu/uocpapers/7/dt/esp/alberich_roig.html
+
 [Creatividad e Innovación Audiovisual](https://www.ugr.es/estudiantes/grados/grado-comunicacion-audiovisual/creacion-difusion-nuevos-contenidos-audiovis)
 
 [Facultad de Comunicación y Documentación](https://fcd.ugr.es/)
