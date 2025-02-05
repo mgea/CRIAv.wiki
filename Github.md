@@ -1,12 +1,19 @@
 ### Qué es: 
 
-Es un [Sistema de Control de Versiones](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Acerca-del-Control-de-Versiones) (SCV) y repositorio de software muy popular 
+Es un [Sistema de Control de Versiones](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Acerca-del-Control-de-Versiones) (SCV) y repositorio de software muy popular. Se trata de una plataforma de alojamiento de código online que permite a los desarrolladores compartir su trabajo y colaborar con otros desarrolladores, equipos de trabajo o con cualquiera que interese su aplicación. 
 
-![](https://nextgen.group/hubfs/github_PNG65.png)
 
+
+![](https://github.blog/wp-content/uploads/2024/06/create-new-repository.gif)
 GitHub (http://github.com/) es uno de los repositorios de software (y de contenido) Open Source gratuito más importante (lanzamiento en 2008). 
 
 Permite organizar el trabajo de **versiones** y en equipo. Funcionamiento distribuido (un repositorio publico con un proyecto y ramificaciones/branches) y muchas copias personales (mediante una clonación del original).
+
+Un repositorio es un lugar donde se almacena y se comparte código y puede ser utilizado por una o varias personas al mismo tiempo, siempre que cuenten con los permisos adecuados.
+
+Una de las principales características de GitHub es la capacidad de trabajar en equipo.
+
+Los desarrolladores pueden colaborar en proyectos de código abierto, lo que significa que cualquier persona puede contribuir al proyecto.
 
 
 
@@ -26,7 +33,7 @@ EL uso principal de Github es como repositorio distribuido de gestión de proyec
 
 ### Glosario 
 
-* Reposi torio (repository). Es la “carpeta” con el proyecto (ficheros+documentación).  Cada repositorio conserva un histórico de revisiones. Pueden y pueden ser públicos or privados (Github sólo admite proyectos Open Source). Cada proyecto dispone de:
+* Repositorio (repository). Es la “carpeta” con el proyecto (ficheros+documentación).  Cada repositorio conserva un histórico de revisiones. Pueden y pueden ser públicos or privados (Github sólo admite proyectos Open Source). Cada proyecto dispone de:
 * Code / Ficheros. Fuentes que forman parte del repositorio. Generalmente se añade un README.md (documento que explica repositorio) y la licencia del proyecto (ej. MIT CC).  
 * Ideas/problemas (issues) a resolver. Colección de recomendaciones para el proyecto. Pueden generar un debate / comentarios, y etiquetarse (resueltas… ) 
 * Colaboradores (collaborators) Lista de múltiples colaboradores con capacidad de leer/escribir en proyecto (deben ser invitar a colaborar desde “Settings”)
@@ -36,6 +43,16 @@ EL uso principal de Github es como repositorio distribuido de gestión de proyec
 * (likes, stars, contribuciones, etc.)
 
 ![](https://diegobersano.wordpress.com/wp-content/uploads/2017/06/introgit-resumen1.png)
+
+
+Crear un fork 
+
+
+![](https://github.blog/wp-content/uploads/2024/06/create-new-fork.gif)
+
+
+
+
 
 Ref: https://www.xataka.com/basics/que-github-que-que-le-ofrece-a-desarrolladores
 
