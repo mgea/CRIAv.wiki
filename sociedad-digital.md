@@ -24,6 +24,8 @@ PANORAMA ACTUAL... 2025
 
 ## Generaciones de la era digital
 
+![](https://mkt360grados.com/wp-content/uploads/2021/03/GENERACIONES-1.png)
+
 Las 6 generaciones de la era digital: [Somos la generación de Internet](https://cdn5.icemd.com/app/uploads/2018/12/Estudio_6-generaciones-de-la-era-digital-.pdf) (icemd, 2017)
 * Generación Silenciosa (1925 y 1944)
 * Baby-Boomers (1945 y 1964)
@@ -31,6 +33,10 @@ Las 6 generaciones de la era digital: [Somos la generación de Internet](https:/
 * Y - Millenials (1980 y 2000)
 * Z (2001 y 2011)
 * Alpha (2012- actualidad)
+
+[Interactivo sobre generaciones digitales] https://view.genially.com/5fc2883f5906430cf8af963a/horizontal-infographic-timeline-generaciones-de-la-era-digital
+
+
 
 ## Volumen de datos digitales y consumo
 
