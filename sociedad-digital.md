@@ -10,6 +10,8 @@ PANORAMA ACTUAL... 2025
 * Los usuarios activos en redes sociales superado los 5 billones, 62,3% de la población mundial
 * Instagram es la RRSS favorita, y TikTok la que se pasa más tiempo conectado
 
+[[consumo responsable]]
+
 ### Pioneros y visionarios
 
 * **Alan Turing** (1912-1954) creador de la máquina de Turing, precursor de las computadoras [¿quién era Alan Turing?](https://www.youtube.com/watch?v=Ja_keia1MO4) 
