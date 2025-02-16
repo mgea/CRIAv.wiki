@@ -2,6 +2,27 @@ Welcome to the CRIAv wiki!
 
 Apuntes asignatura Creatividad e Innovación audiovisual-B
 
+### 0B Creación de proyectos interactivos / interactive storytelling 
+
+**Reto del curso:** desarrollo de un PROYECTO CREATIVO (UNA IDEA DE PRODUCCIÓN AUDIOVISUAL) basada en la WEB (usando diferentes herramientas y tecnologías de producción de contenido HTML) mediante creación colectiva (en EQUIPO) 
+
+* Trabajo en equipo (**colaboración**) 
+* Crear **ideas originales** que sean atractiva para el público
+* Implementar en un** proyecto interactivo para la web**
+
+Metodología: **LeanUX** (Idea / Make / Check) https://uxcellence.com/2014/the-fuel-and-the-engine
+
+Propuestas de [storytelling](https://github.com/mgea/storytelling/) 
+
+[[Inspiración]]
+
+
+
+
+<br>
+
+------ 
+
 
 ### 1B Sociedad digital / Cultura audiovisual
 
