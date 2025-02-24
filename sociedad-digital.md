@@ -7,7 +7,7 @@ PANORAMA ACTUAL... 2025
 > “Una sociedad red es aquella cuya estructura social  está compuesta de redes potenciadas por tecnologías digitales de la comunicación y la información basadas en la microelectrónica“ Manuel Castells, 2001
 
 [We are social: 5 billion social media users](https://wearesocial.com/es/blog/2024/01/digital-2024-5-billiones-de-usuarios-en-social-media/) (We Are Social, 2024)
-* Los usuarios activos en redes sociales superado los 5 billones, 62,3% de la población mundial
+* Los usuarios activos en redes sociales superado los 5.000 millones, 62,3% de la población mundial
 * Instagram es la RRSS favorita, y TikTok la que se pasa más tiempo conectado
 
 [[consumo responsable]]
