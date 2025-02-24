@@ -33,7 +33,7 @@ Las 6 generaciones de la era digital: [Somos la generación de Internet](https:/
 * Baby-Boomers (1945 y 1964)
 * X (1965 y 1979)
 * Y - Millenials (1980 y 2000)
-* Z (2001 y 2011)
+* Z - Zoomers (2001 y 2011)
 * Alpha (2012- actualidad)
 
 [Interactivo sobre generaciones digitales] https://view.genially.com/5fc2883f5906430cf8af963a/horizontal-infographic-timeline-generaciones-de-la-era-digital
