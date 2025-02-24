@@ -54,7 +54,7 @@ El crecimiento del **Universo Digital se expande de forma exponencial** por el c
 
 * Estimación datos 2024 - > 147 ZB
 * Se producen 0.4 Zettabytes cada día (1ZB = 1.000.000.000TB) https://explodingtopics.com/blog/data-generated-per-day
-* La Humanidad había creado hasta 2003 una cantidad equivalente a 5 Exabytes (Eric Schmidt, CEO de Google, 2011) y esa cifra, cuando lo dijo, se generaba en 2 días. https://blog.rjmetrics.com/2011/02/07/eric-schmidts-5-exabytes-quote-is-a-load-of-crap/
+* La Humanidad había **creado hasta 2003 una cantidad equivalente a 5 Exabytes** (Eric Schmidt, CEO de Google, 2011) y esa cifra, cuando lo dijo, se generaba en 2 días. https://blog.rjmetrics.com/2011/02/07/eric-schmidts-5-exabytes-quote-is-a-load-of-crap/
 * El 99,9% de la información generada es en formato digital (https://www.fundacionmapfre.org/blog/cuanta-informacion-se-genera-y-almacena-en-el-mundo/)
 VolumenDatos Statista
 
