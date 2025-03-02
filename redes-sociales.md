@@ -66,9 +66,32 @@ Nueva forma de consumir y producir contenidos
 
   2017 [#metoo](https://es.wikipedia.org/wiki/Me_Too_(movimiento)) 
 
-* Personajes (reales/ficticios) 
+* **Personajes** (reales/ficticios) 
+
+  2011 [Norcoreano](https://x.com/norcoreano) 
 
   2014 [@Farah_Gazan](https://www.bbc.com/news/newsbeat-28554796) 
 
   2015 [@RealDonaldTrump](https://www.rtve.es/noticias/20210109/twitter-suspende-permanentemente-cuenta-trump-por-riesgo-incitacion-a-violencia/2063841.shtml) 
   - [Twitter, el pájaro que llevó a Donald Trump a CasaBlanca, Mª Fernandez Santiago, TFM UOC, 2018](https://openaccess.uoc.edu/bitstream/10609/83110/6/mfernandezsantiTFM0618memoria.pdf)
+
+
+
+## Consecuencias 
+
+Comportamiento (de usuarios):
+
+- [ ] Infoxicación
+- [ ] Distracción
+- [ ] Prosumers
+- [ ] Sobreexposición
+- [ ] Desinformación 
+  * Trolls (2011- )    [link](https://protecciondatos-lopd.com/empresas/trolls-internet-tipos-trolling/)
+  * Fake News (2016- )   [link](https://www.ifj.org/fileadmin/user_upload/Fake_News_-_FIP_AmLat.pdf)
+  * Postverdad (2016 -)  [link](https://www.unav.edu/web/ciencia-razon-y-fe/la-era-de-la-posverdad-la-posveracidad-y-la-charlataneria)
+  * Deep Fake (2020 - )  [link]https://www.incibe.es/aprendeciberseguridad/deepfakes
+
+
+
+
+
