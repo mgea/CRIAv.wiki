@@ -102,5 +102,6 @@ Comportamiento (de usuarios):
 
 * J. C. Camus (2009) **Tienes cinco segundos** CCBYNCSA http://www.tienes5segundos.cl/, enlace CCBYSA: https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15
 * L. Shifman (2014) **Memes in Digital Culture**, 2014 MIT Press [link](https://direct.mit.edu/books/book/2214/Memes-in-Digital-Culture)
+* M. Yáñez Anllo (2014) Micronarrativas audiovisuales: comprender y practicar memes, Vines y gif animados. taller online dentro del programa del Espacio-Red de Prácticas y Culturas Digitales de la Universidad  Internacional de Andalucía (UNIA). https://narrativascruzadas.wordpress.com/2016/04/13/micronarrativas-audiovisuales-comprender-y-practicar-memes-vines-y-gif-animados/
 
 
