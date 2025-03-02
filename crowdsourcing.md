@@ -61,11 +61,13 @@ Formas:
 
 ## Bibliografía
 
-* (Cobo, PlanetaWeb 2.0) C. Cobo, Hugo Pardo Kuklinski (2006) Planeta Web 2.0. Inteligencia colectiva o medios fast food, [planetaweb2](https://universoabierto.org/2016/07/20/planeta-web-2-0-inteligencia-colectiva-o-medios-fast-food/)
+* M. Gea (2022) **Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto** en Transmedialización y crowdsourcing en la cultura mediática contemporánea, J. Alberich D. Sánchez-mesa (editores), Ed. Universidad de Granada, ISBN 978-84-338-6929-6.Versión Creative Commons (https://github.com/mgea/CCpapers, updated 21/01/2022)
+
+* C. Cobo, Hugo Pardo Kuklinski (2006) **Planeta Web 2.0. Inteligencia colectiva o medios fast food**, [planetaweb2](https://universoabierto.org/2016/07/20/planeta-web-2-0-inteligencia-colectiva-o-medios-fast-food/)
 
 * [Gillmor, 2004](https://library.uniteddiversity.coop/Media_and_Free_Culture/We_the_Media.pdf) media We the Media Grassroots Journalism by the People, for the People, O'Reilly Media 2004
 
-* Howe en "The rise of Crowsourcing", Wired, 2006 https://www.wired.com/2006/06/crowds/
+* J. Howe en "The rise of Crowsourcing", Wired, 2006 https://www.wired.com/2006/06/crowds/
 
 * [Brabham](https://wtf.tw/ref/brabham.pdf) Brabham, Daren (2013) Crowdsourcing, Massachusetts Institute of Technology
 
