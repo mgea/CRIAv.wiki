@@ -57,3 +57,15 @@ El nacimiento del **Prosumidor**
 Nueva forma de consumir y producir contenidos
 
 * Selfie - https://mgea.github.io/content/resources/Selfie.html
+
+* Producción en RRSS: #hashtag  
+
+  2014 [@Farah_Gazan](https://www.bbc.com/news/newsbeat-28554796) 
+
+  2015 [#tevi](https://www.lineazerometro.com/noticias/2015/1/13/llega-el-tevi-de-la-galera-de-magdalena)   
+
+  2016 [#MannequinChallenge](https://web.archive.org/web/20161227200223/http://verne.elpais.com/verne/2016/11/18/articulo/1479466174_498582.html) 
+
+  2017 [#metoo](https://es.wikipedia.org/wiki/Me_Too_(movimiento)) 
+
+ 
