@@ -2,6 +2,33 @@
 
 La sociedad-red ha creado nuevas formas de producción de contenidos y diferente forma de consumirlos.
 
+## Historia 
+
+* Concepto de conectividad: el experimento de Stanley Milgran [6 grados de separación](https://es.wikipedia.org/wiki/Seis_grados_de_separaci%C3%B3n) 
+
+* Experimento del Oráculo de Bacon http://oracleofbacon.org/ 
+
+![](https://oracleofbacon.org/images/bacon-graph.jpg)
+
+De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales. 
+* Historia de [Six Degrees](https://www.bbc.com/mundo/noticias-48558989) 
+* Evolución y tipología de redes sociales. https://concepto.de/redes-sociales/
+
+  - [ ] 1997 Six Degrees <br>
+  - [ ] 2003 [Friendster](https://friendster.com/) <br>
+  - [ ] 2003 [LinkedIn](https://es.linkedin.com/) <br>
+  - [ ] 2003 [MySpace](https://myspace.com/) <br>
+  - [ ] 2004 [Facebook](https://www.facebook.com/)  <br>
+  - [ ] 2005 [YouTube](https://www.youtube.com/) <br>
+  - [ ] 2006 [Twitter](https://x.com/) 
+  - [ ] 2010 [Instagram](https://www.instagram.com/)
+  - [ ] 2010 [Pinterest](https://es.pinterest.com/)
+  - [ ] 2011 [Snapchat](https://www.snapchat.com/es)
+  - [ ] 2016 [TikTok](https://www.tiktok.com/) 
+
+
+<br> 
+
 ## Identidad
 
 ![](https://api.time.com/wp-content/uploads/2014/01/1101130520_600.jpg?quality=85&w=2400)
