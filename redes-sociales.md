@@ -80,7 +80,7 @@ Nueva forma de consumir y producir contenidos
 * **Producción de contenidos**
 
  - Tienes 5 Segundos (Juan Carlos Camus, 2009) http://tienes5segundos.cl/   
-  > [link CCBYSA](https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15)
+    > [link CCBYSA](https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15)
 
 ## Consecuencias 
 
@@ -98,5 +98,9 @@ Comportamiento (de usuarios):
 
 
 
+## Bibliografía
+
+* J. C. Camus (2009) **Tienes cinco segundos** CCBYNCSA http://www.tienes5segundos.cl/, enlace CCBYSA: https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15
+* L. Shifman (2014) **Memes in Digital Culture**, 2014 MIT Press [link](https://direct.mit.edu/books/book/2214/Memes-in-Digital-Culture)
 
 
