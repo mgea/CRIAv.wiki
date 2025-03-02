@@ -61,7 +61,7 @@ Formas:
 
 ## Bibliografía
 
-* M. Gea (2022) **Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto** en Transmedialización y crowdsourcing en la cultura mediática contemporánea, J. Alberich D. Sánchez-mesa (editores), Ed. Universidad de Granada, ISBN 978-84-338-6929-6.Versión Creative Commons CCBYNCSA [link](https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing), updated 21/01/2022
+* M. Gea (2022) **Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto** en Transmedialización y crowdsourcing en la cultura mediática contemporánea, J. Alberich D. Sánchez-mesa (editores), Ed. Universidad de Granada, ISBN 978-84-338-6929-6.Versión Creative Commons CCBYNCSA https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/, updated 21/01/2022
 
 * C. Cobo, Hugo Pardo Kuklinski (2006) **Planeta Web 2.0. Inteligencia colectiva o medios fast food**, [planetaweb2](https://universoabierto.org/2016/07/20/planeta-web-2-0-inteligencia-colectiva-o-medios-fast-food/)
 
