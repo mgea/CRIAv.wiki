@@ -77,6 +77,10 @@ Nueva forma de consumir y producir contenidos
 
   2023 [Cibermendig@s](https://www.elarchivo.com/china-el-fenomeno-los-ciber-mendigos-n5326125) 
 
+* **Producción de contenidos**
+
+ - Tienes 5 Segundos (Juan Carlos Camus, 2009) http://tienes5segundos.cl/   
+  > [link CCBYSA](https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15)
 
 ## Consecuencias 
 
