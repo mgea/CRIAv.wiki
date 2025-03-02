@@ -69,8 +69,8 @@ Formas:
 
 * [Brabham](https://wtf.tw/ref/brabham.pdf) Brabham, Daren (2013) Crowdsourcing, Massachusetts Institute of Technology
 
-
 * [Alberich]  Jordi Alberich, Antoni Roig(2008)Creación y producción audiovisual colaborativa.
 Implicaciones sociales y culturales del uso de software libre
 y recursos audiovisuales de código abierto, UOC papers n.º 7, 2008, ISSN 1885-1541  https://www.uoc.edu/uocpapers/7/dt/esp/alberich_roig.html
 
+* TXARO ARRAZOLA-OÑATE (2012) CREACIÓN COLECTIVA. Teorías sobre la noción de autoría, modelos colaborativos de creación e implicaciones para la práctica y la educación del arte contemporáneo, PhD U.Pais Vasco (UPV/EHU) - https://produccioncientifica.ugr.es/documentos/5ecb7f642999521315202567
