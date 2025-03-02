@@ -58,7 +58,7 @@ Nueva forma de consumir y producir contenidos
 
 * **Selfie** - https://mgea.github.io/content/resources/Selfie.html
 
-* Producción en RRSS: **#hashtag  **
+* Producción en RRSS: **#hashtag**
 
   2015 [#tevi](https://www.lineazerometro.com/noticias/2015/1/13/llega-el-tevi-de-la-galera-de-magdalena)   
 
