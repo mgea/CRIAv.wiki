@@ -56,7 +56,7 @@ El nacimiento del **Prosumidor**
 
 Nueva forma de consumir y producir contenidos
 
-* **Selfie **- https://mgea.github.io/content/resources/Selfie.html
+* **Selfie** - https://mgea.github.io/content/resources/Selfie.html
 
 * Producción en RRSS: **#hashtag  **
 
