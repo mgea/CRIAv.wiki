@@ -37,9 +37,14 @@ De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales.
 * Millennials: [The Me Me Me Generation](https://time.com/247/millennials-the-me-me-me-generation/) 
 * Del auge de los **memes**: [origen y evolucion](https://herdthinner.medium.com/the-origin-of-memes-from-humble-beginnings-to-internet-stardom-2e25643fe90d) a los **meme coins** [la meme culture](https://medium.com/@jesse-qin/from-memes-to-millions-what-trump-meme-coin-taught-me-about-meme-culture-9b050918352d)
 
+![Doge](https://upload.wikimedia.org/wikipedia/en/5/5f/Original_Doge_meme.jpg)
 
 
+  > "Like many Web 2.0 applications, memes diffuse from person to person, but shape and reflect general social mindsets" <br>
+  > Limor Shifman ( Memes in Digital Culture, 2014 MIT Press)  [link](https://direct.mit.edu/books/book/2214/Memes-in-Digital-Culture)
 
+El nacimiento del **Prosumidor**  
+  * Concepto de la novela "the third wave” de Alvin Toffler [link](https://archive.org/details/the-third-wave-by-alvin-toffler-z-lib.org)
 ## Nuevos trabajos
 * Community manager
 * Youtuber / Instagramer / Tiktoker
