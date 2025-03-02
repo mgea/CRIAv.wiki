@@ -56,11 +56,9 @@ El nacimiento del **Prosumidor**
 
 Nueva forma de consumir y producir contenidos
 
-* Selfie - https://mgea.github.io/content/resources/Selfie.html
+* **Selfie **- https://mgea.github.io/content/resources/Selfie.html
 
-* Producción en RRSS: #hashtag  
-
-  2014 [@Farah_Gazan](https://www.bbc.com/news/newsbeat-28554796) 
+* Producción en RRSS: **#hashtag  **
 
   2015 [#tevi](https://www.lineazerometro.com/noticias/2015/1/13/llega-el-tevi-de-la-galera-de-magdalena)   
 
@@ -68,4 +66,9 @@ Nueva forma de consumir y producir contenidos
 
   2017 [#metoo](https://es.wikipedia.org/wiki/Me_Too_(movimiento)) 
 
- 
+* Personajes (reales/ficticios) 
+
+  2014 [@Farah_Gazan](https://www.bbc.com/news/newsbeat-28554796) 
+
+  2015 [@RealDonaldTrump](https://www.rtve.es/noticias/20210109/twitter-suspende-permanentemente-cuenta-trump-por-riesgo-incitacion-a-violencia/2063841.shtml) 
+  - [Twitter, el pájaro que llevó a Donald Trump a CasaBlanca, Mª Fernandez Santiago, TFM UOC, 2018](https://openaccess.uoc.edu/bitstream/10609/83110/6/mfernandezsantiTFM0618memoria.pdf)
