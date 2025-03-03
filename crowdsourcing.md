@@ -11,6 +11,12 @@ Origen del término es de Jeff Howe en "The rise of Crowsourcing", Wired, 2006
 
 ### Crowdsourcing como estrategia creativa
 
+
+* Crowdsourcing audiovisual: nuevas estrategias de creación, [Jordi Alberich, #aCienciaCerca -57, 2018](https://www.youtube.com/watch?v=T0WNUzhL-4Q)
+
+
+![#aCienciaCerca - 57. Crowdsourcing audiovisual: nuevas estrategias de creación, por Jordi Alberich](https://i.ytimg.com/vi/T0WNUzhL-4Q/maxresdefault.jpg)
+
 Consiste en diseñar procesos de colaboración en masa bajo los principios de las dinámicas de software libre:
 
 > * Transparencia
