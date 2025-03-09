@@ -62,7 +62,7 @@ The JohnnyCashProject, Chris Milk 2012
 
 El Crowdsourcing permite la creatividad donde el producto final es la suma de todas las participaciones. Tu identidad es importante en el producto final.
 
-![](https://i.ytimg.com/vi/vcsSc2iksC0/maxresdefault.jpg)
+![liad|200](https://i.ytimg.com/vi/vcsSc2iksC0/maxresdefault.jpg)
 
 **Life in a Day** (Kevin Macdonald, Ridley Scott, 2011). El proyecto consistía en un documental que se puede visionar en Youtube (de modo gratuito) donde se recogía la vida en un día de multitud de personas anónimas de lo que pasó un 24 de julio de 2010. Para crear el documental de apenas 90 minutos se recibieron más de 4.500 horas de grabación de más de 80.000 contribuciones de 192 países. 
 
@@ -70,7 +70,10 @@ Según comenta su director, "fue totalmente sorprendente la generosidad de la ge
 
 En el portal de lifeinaday de Youtube se encuentra una secuela del año 2020 por la pandemia. 
 
+https://www.youtube.com/user/lifeinaday
 
+* Life in a day 2010 - https://www.youtube.com/watch?v=JaFVr_cJJIY
+* Life in a day 2020 - https://www.youtube.com/watch?v=XKitnf6CNLo
 
 
 
@@ -84,6 +87,14 @@ Formas:
 * RECOMPENSA - (Rewards-based crowdfunding ) Los inversores invierten cantidades relativamente pequeñas (1-50€) y reciben un producto o servicio (que puede ser personalizado)
 * PRESTAMOS - (Debt crowdfunding) Los inversores prestan cantidades (rondando los 1.000€) y reciben intereses por el préstamo.
 * DONATIVOS - (Donation-based crowdfunding) Las personas donan al proyecto sin ningún tipo de recompensa. Se usa para proyecto sin fines de lucro, ONGs.
+
+Casos: 
+
+* Goteo - https://www.goteo.org
+* KickStarter - https://www.kickstarter.com/projects/
+
+
+
 
 ## Bibliografía
 
