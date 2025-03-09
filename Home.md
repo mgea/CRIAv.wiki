@@ -38,7 +38,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 
 * [[sociedad digital]] La sociedad digital caracterítiscas del ecosistema digital
 * [[redes sociales]] Identidad y producción en la sociedad-red
-* crowdsourcing - Produccción mediante crowdsourcing
+* [[crowdsourcing]] - Producción mediante crowdsourcing
 
 
 ### 2B Ideación y producción digital en la red 
