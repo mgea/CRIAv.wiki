@@ -37,14 +37,18 @@ Estos modelos de colaboración masiva pueden tener muchas formas de producirse, 
 
 ## Casos de Crowdsourcing creativos 
 
+### Arte y crowdsourcing: net.art
 
-Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) 
+Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) como una unión de artistas libres a través de las nuevas redes 
+
 * Vuk Cosic http://www.ljudmila.org/~vuk/   
 * [Natalie Bookchin](http://www.calarts.edu/~bookchin) http://easylife.org/netart/ 
 * **Internet Surfing Club** https://sites.rhizome.org/surfclubs/
 
 
+### Branding Crowdsourcing: JonhyCashProject
 
+Uso de estrategias colaborativas para potenciar la marca y sentido de pertenencia de la comunidad.
 
 ![JonhyCashProject|150](https://camo.githubusercontent.com/2f523415a3c9f6f8dce38d67d647ec1c137bd0d17494f25e3c046301dbc7595f/68747470733a2f2f69302e77702e636f6d2f696d67732e68697065727465787475616c2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031302f31312f4a6f686e6e794361736850726f6a6563742e6a70673f6669743d343030253243333730267175616c6974793d35302673747269703d616c6c2673736c3d31)
 
@@ -53,6 +57,22 @@ The JohnnyCashProject, Chris Milk 2012
 * http://www.thejohnnycashproject.com/
 
 * https://vimeo.com/15416762
+
+### Crowdsourcing Participativo: Life in a Day
+
+El Crowdsourcing permite la creatividad donde el producto final es la suma de todas las participaciones. Tu identidad es importante en el producto final.
+
+![](https://i.ytimg.com/vi/vcsSc2iksC0/maxresdefault.jpg)
+
+**Life in a Day** (Kevin Macdonald, Ridley Scott, 2011). El proyecto consistía en un documental que se puede visionar en Youtube (de modo gratuito) donde se recogía la vida en un día de multitud de personas anónimas de lo que pasó un 24 de julio de 2010. Para crear el documental de apenas 90 minutos se recibieron más de 4.500 horas de grabación de más de 80.000 contribuciones de 192 países. 
+
+Según comenta su director, "fue totalmente sorprendente la generosidad de la gente mostrándonos estas historias que estaban tan dentro de sus corazones". Fue presentado con éxito en el festival de Sundance, y su originalidad y frescura ha provocado que esta experiencia se repitiera en innumerables diferentes ocasiones. 
+
+En el portal de lifeinaday de Youtube se encuentra una secuela del año 2020 por la pandemia. 
+
+
+
+
 
 ## Crowdfunding
 
