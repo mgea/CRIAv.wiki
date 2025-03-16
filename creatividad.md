@@ -32,7 +32,19 @@ INfo: https://esdima.com/proceso-creativo/
 
 ##  Design thinking: Pensamiento de diseño
 
+> **Design thinking** can be described as a discipline that uses the designer’s sensibility and methods to match people’s needs with what is technologically feasible and what a viable business strategy can convert into customer value and market opportunity (Tim Brown, IDEO)
 
+![](https://www.explorerlabs.co/wp-content/uploads/2021/10/explorer-labs-outdates-desirability-viability-feasibility-venn-diagram.png)
+
+Facilita el planteamiento creativo mediante pensamiento divergente/convergente [ref IDEO](https://designthinking.ideo.com/#design-thinking-context): 
+
+![](https://cdn.prod.website-files.com/67917634287e7dee937a9dd3/679a3d1dee038f25da43cc26_DT-2-Converge_diverge.svg)
+
+Fases: 
+
+![](https://i0.wp.com/fusiona.cl/wp-content/uploads/2021/03/1fwVxAJhjEFpfp6B8HVe0YA.jpg)
+
+<br>
 
 * El pensamiento de diseño comenzó como un proceso para crear nuevas e impecables tecnologías y productos.
 * Es una parte fundamental de la metodología de design Thinking 
@@ -40,23 +52,42 @@ INfo: https://esdima.com/proceso-creativo/
 
 * El **Pensamiento de Diseño** o "la forma en la que piensan los diseñadores” Surge en la Universidad de California en los años 70, d.school (https://dschool.stanford.edu/), precursora de la consultoría IDEO. https://designthinking.ideo.com/
 
-Es una metodología para generar ideas innovadoras
-Su eficacia es entender y dar solución a las necesidades reales de los usuarios.
-Basado en la observación de lo que quieren las personas y lo que necesitan en su vida cotidiana, lo que les gusta de un determinado producto 
-Importancia de experimentar y prototipar
-Herramienta “visual”
+* Es una metodología para generar ideas innovadoras
+* Su eficacia es entender y dar solución a las necesidades reales de los usuarios.
+* Basado en la observación de lo que quieren las personas y lo que necesitan en su vida cotidiana, lo que les gusta de un determinado producto 
+* Importancia de experimentar y prototipar
+* Herramienta “visual”
 
 
+Herramientas / **Toolkit de pensamiento de diseño**: 
+
+* IDEO Desing Kit (original) https://www.designkit.org/
+<br>
+* https://designthinking.es/tecnicas-de-innovacion/
+<br>
+* UOC Design Thinking toolkit - https://design-toolkit.recursos.uoc.edu/es/design-thinking/
+  * https://design-toolkit.recursos.uoc.edu/es/
 
 
 
 ref: https://designthinking.es/que-es-design-thinking/
+
 ref: https://www.wework.com/es-LA/ideas/professional-development/what-is-design-thinking
 
 
 <br>
 
 ## Espiral de pensamiento creativo (Resnick)
+
+[Michael Resnick](https://www.media.mit.edu/people/mres/overview/) es director del Lifelong Kindergarten del MIT Medialab y desarrollador del lenguaje Scratch pensando para que aprendan los niños a programar. Nos propone una estrategia para ser creativos en este mundo cambiante:
+
+ > “el éxito se basa no solamente en lo que sabes o en cuánto sabes, sino más bien en tu habilidad para pensar y actuar creativamente”  (Resnick) 
+
+Esta espiral se basa en un proceso de imaginar lo que quieres hacer, para lo cual nos debemos poner manos a la obra para crearlo con las herramientas que dispongamos y a continuación, se debe “jugar” con lo que hemos hecho y lo compartimos con otros compañeros, reflexionando sobre lo que hemos hecho, como lo hemos usado y cómo lo han hecho los demás para a continuación imaginar cómo mejorar esa experiencia de juego. 
+
+Es importante usar espacios de “aprendizaje” tipo sandbox como AppInventor, Scratch o [codepen.io](http://codepen.io/)
+
+![](https://profuturo.education/wp-content/uploads/2021/02/18-12-2015-13-12-45-4-1.jpg)
 
 
 
@@ -66,4 +97,7 @@ ref: https://www.wework.com/es-LA/ideas/professional-development/what-is-design-
 * Interaction Design Foundation - IxDF. (2021, September 12). **What are the Stages of Creativity?**. Interaction Design Foundation - IxDF. https://www.interaction-design.org/literature/article/what-are-the-stages-of-creativity 
 * d.school, Stanford -  https://dschool.stanford.edu/
 * IDEO Design Thinking - https://designthinking.ideo.com/
+* Resnick, Mitch (2012). "**Enseñemos a los niños a codificar**". **TED talk** [https://www.ted.com/talks/mitch_resnick_let_s_teach_kids_to_code?language=es](https://www.ted.com/talks/mitch_resnick_let_s_teach_kids_to_code?language=es)
+* Resnick, Mitch (2007). "**Sembrando las semillas para una sociedad más creativa**" 2007, ISTE (International Society for Technology in Education) [https://web.media.mit.edu/~mres/papers/sowing-seeds-spanish-translation.pdf](https://web.media.mit.edu/~mres/papers/sowing-seeds-spanish-translation.pdf)
+
 
