@@ -62,17 +62,21 @@ Fases:
 Herramientas / **Toolkit de pensamiento de diseño**: 
 
 * IDEO Desing Kit (original) https://www.designkit.org/
+
 <br>
+
 * https://designthinking.es/tecnicas-de-innovacion/
+
 <br>
+
 * UOC Design Thinking toolkit - https://design-toolkit.recursos.uoc.edu/es/design-thinking/
   * https://design-toolkit.recursos.uoc.edu/es/
 
 
 
-ref: https://designthinking.es/que-es-design-thinking/
-
-ref: https://www.wework.com/es-LA/ideas/professional-development/what-is-design-thinking
+ref: 
+* https://designthinking.es/que-es-design-thinking/
+* https://www.wework.com/es-LA/ideas/professional-development/what-is-design-thinking
 
 
 <br>
