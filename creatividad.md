@@ -4,6 +4,7 @@
 > * Design thinking (Tim Brown)
 >   * Pensamiento de diseño 
 > * Espiral de pensamiento creativo (Resnick)
+> * User Experience (LeanUX)
 
 
 La creatividad es un proceso, un conjunto de fases desarrolladas para utilizar la creatividad como herramienta para resolver un problema o realizar un proyecto. (IxDF 2021)
@@ -66,20 +67,14 @@ Fases:
 Herramientas / **Toolkit de pensamiento de diseño**: 
 
 * IDEO Desing Kit (original) https://www.designkit.org/
-
-<br>
-
 * https://designthinking.es/tecnicas-de-innovacion/
-
-<br>
-
 * UOC Design Thinking toolkit - https://design-toolkit.recursos.uoc.edu/es/design-thinking/
   * https://design-toolkit.recursos.uoc.edu/es/
 
 
 
 
-## UX (User Experience) 
+## UX (User Experience) 
 
 La e**X**periencia de **U**suario (UX) es el proceso para generar emociones y actitudes positivas de las personas al utilizar un determinado producto, con objeto que además, mejore su capacidad de atracción (engagement) y retención.                                                                 [GARRET10]
 
