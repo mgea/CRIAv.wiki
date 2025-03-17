@@ -34,6 +34,8 @@ INfo: https://esdima.com/proceso-creativo/
 
 > **Design thinking** can be described as a discipline that uses the designer’s sensibility and methods to match people’s needs with what is technologically feasible and what a viable business strategy can convert into customer value and market opportunity (Tim Brown, IDEO)
 
+Desing thinking es un método muy usado para la creatividad sobre todo para favorecer la **innovación**
+
 ![](https://www.explorerlabs.co/wp-content/uploads/2021/10/explorer-labs-outdates-desirability-viability-feasibility-venn-diagram.png)
 
 Facilita el planteamiento creativo mediante pensamiento divergente/convergente [ref IDEO](https://designthinking.ideo.com/#design-thinking-context): 
@@ -59,6 +61,8 @@ Fases:
 * Herramienta “visual”
 
 
+### Design toolkit
+
 Herramientas / **Toolkit de pensamiento de diseño**: 
 
 * IDEO Desing Kit (original) https://www.designkit.org/
@@ -71,6 +75,23 @@ Herramientas / **Toolkit de pensamiento de diseño**:
 
 * UOC Design Thinking toolkit - https://design-toolkit.recursos.uoc.edu/es/design-thinking/
   * https://design-toolkit.recursos.uoc.edu/es/
+
+
+
+
+## UX (User Experience) 
+
+La e**X**periencia de **U**suario (UX) es el proceso para generar emociones y actitudes positivas de las personas al utilizar un determinado producto, con objeto que además, mejore su capacidad de atracción (engagement) y retención.                                                                 [GARRET10]
+
+* Está pensado para generar diseños, productos, servicios como experiencias 
+* Se basa en técnicas de Design Thinking 
+
+Más Info: https://a-mediaux.vev.site/ux-report
+
+Proceso **LeanUX**: 
+
+![](https://cdn.vev.design/cdn-cgi/image/f=auto,q=82/private/R28FFoFvjqRkOSLAKU0meXkRuZV2/image/JrWmE8gU58.png)
+
 
 
 
@@ -92,6 +113,16 @@ Esta espiral se basa en un proceso de imaginar lo que quieres hacer, para lo cua
 Es importante usar espacios de “aprendizaje” tipo sandbox como AppInventor, Scratch o [codepen.io](http://codepen.io/)
 
 ![](https://profuturo.education/wp-content/uploads/2021/02/18-12-2015-13-12-45-4-1.jpg)
+
+
+
+## Valorar cuales de los siguientes métodos os pueden ser útiles: 
+
+* https://designthinking.es/categoria/ideacion/
+* https://www.interaction-design.org/literature/article/introduction-to-the-essential-ideation-techniques-which-are-the-heart-of-design-thinking
+
+
+
 
 
 
