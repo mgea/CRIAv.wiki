@@ -9,6 +9,10 @@
 
 La creatividad es un proceso, un conjunto de fases desarrolladas para utilizar la creatividad como herramienta para resolver un problema o realizar un proyecto. (IxDF 2021)
 
+
+<br>
+<br>
+
 ## Procesos Creativos
 
 
@@ -29,6 +33,7 @@ INfo: https://esdima.com/proceso-creativo/
 
 
 
+<br>
 <br>
 
 ##  Design thinking: Pensamiento de diseño
@@ -61,6 +66,7 @@ Fases:
 * Importancia de experimentar y prototipar
 * Herramienta “visual”
 
+<br>
 
 ### Design toolkit
 
@@ -72,6 +78,8 @@ Herramientas / **Toolkit de pensamiento de diseño**:
   * https://design-toolkit.recursos.uoc.edu/es/
 
 
+<br>
+<br>
 
 
 ## UX (User Experience) 
@@ -95,6 +103,7 @@ ref:
 * https://www.wework.com/es-LA/ideas/professional-development/what-is-design-thinking
 
 
+<br>
 <br>
 
 ## Espiral de pensamiento creativo (Resnick)
