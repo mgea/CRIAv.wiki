@@ -4,6 +4,6 @@
 
 Facultad de Comunicación y Documentación - Universidad de Granada 
 
-[Miguel Gea](https://github.com/mgea) 
+[Miguel Gea](https://mgea.github.io/about) 
 
 CCBYNCSA, Enero 2025
