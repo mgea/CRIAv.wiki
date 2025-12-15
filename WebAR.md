@@ -1,6 +1,11 @@
 **WebAR** (Realidad Aumentada Web) es una tecnología que permite a los usuarios experimentar la Realidad Aumentada (RA) directamente en el **navegador web** de su dispositivo (móvil o escritorio), sin necesidad de descargar o instalar ninguna aplicación nativa.
 
+Para saber más: [[Realidad eXtendida (XR)]] 
+
 En esencia, WebAR utiliza las capacidades del navegador (acceso a la cámara, sensores de movimiento, geolocalización, gráficos 3D a través de WebGL) para superponer contenido digital interactivo sobre el mundo real
+
+
+
 
 
 
