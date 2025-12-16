@@ -1,4 +1,4 @@
-## Definición de AR
+# Definición de AR
 
 La Realidad Aumentada (RA) es un tipo de experiencia dentro del paradigma de [[Realidad eXtendida (XR)]] que superpone información digital (como gráficos 3D, texto, videos o sonidos) al mundo real en tiempo real. El resultado es una visión mejorada e interactiva de la realidad.
  
@@ -15,7 +15,7 @@ R. Azuma (1997) establece tres características del sistema para ser considerado
 
 
 
-## Bibliografía: 
+# Bibliografía: 
 
 * Azuma, R. T. (1997). A Survey of Augmented Reality. Presence: Teleoperators and Virtual Environments, 6(4), 355–385. DOI: 10.1162/pres.1997.6.4.355, https://www.cs.unc.edu/~azuma/ARpresence.pdf
 
