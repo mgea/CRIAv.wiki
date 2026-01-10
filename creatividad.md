@@ -7,7 +7,7 @@
 > * User Experience (LeanUX)
 
 
-[[Autores#Javier Moreno]]
+
 
 La creatividad es un proceso, un conjunto de fases desarrolladas para utilizar la creatividad como herramienta para resolver un problema o realizar un proyecto. (IxDF 2021)
 
