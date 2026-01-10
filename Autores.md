@@ -4,6 +4,10 @@ Autores relevantes dentro de la Cultura Digital y la Creatividad de los Medios
 
 # Alessandro D'Amico
 
+
+
+<img src="https://s3.eu-west-2.amazonaws.com/marketors/images/qFJrG9QAO9A9FNveLRJQ-0180-heineken-together-2024-d-ay-1-180-1-s-quare-jpg" height="250"> 
+
  **El software es el mensaje** - Alessandro D’Amico (2014)
 
 **Manovich** _nos invita a mirar más allá del software y examinar las_ **consecuencias culturales de los algoritmos y las aplicaciones de este**” (Manovich, 2013), aunque sin embargo podemos dar un paso más y parafraseando a Marshall McLuhan, se podría decir que "**El Software es el Mensaje** (D'Amico, 2014)
