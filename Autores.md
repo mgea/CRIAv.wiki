@@ -36,6 +36,8 @@ Puntos Clave del Análisis de D'Amico sobre Manovich
 
 # Javier Moreno
 
+<img src="https://www.revistamercurio.es/wp-content/uploads/2022/03/Foto_promocional_Javier_Moreno-683x1024.jpg" height="250"> 
+<img src="https://cdn.grupoelcorteingles.es/SGFM/dctm/MEDIA03/202201/25/00106531926159____1__1200x1200.jpg" height="250"> 
 
 Javier **Moreno** se pregunta **cómo el "mundo real" acabó convertido en big data**: 
 
@@ -52,7 +54,10 @@ Moreno, J. (2022). _El hombre transparente: cómo el “mundo real” acabó co
 # Ray Kurzweil
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Raymond_Kurzweil_Fantastic_Voyage.jpg/500px-Raymond_Kurzweil_Fantastic_Voyage.jpg" width="250">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Raymond_Kurzweil_Fantastic_Voyage.jpg/500px-Raymond_Kurzweil_Fantastic_Voyage.jpg" height="250">
+<img src="https://online.flipbuilder.com/wvbly/kbex/files/thumb/2.jpg" height="250">
+
+
 
 La singularidad tecnológica está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. [Autores#Ray Kurzweil](https://github.com/mgea/CRIAv/wiki/Autores#Ray-Kurzweil)
 
