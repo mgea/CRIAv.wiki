@@ -1,6 +1,6 @@
 1B Sociedad Digital = Identidad digital
 
-## Ecosistema Digital
+# Ecosistema Digital
 
 PANORAMA ACTUAL... 2025
 
@@ -24,7 +24,7 @@ PANORAMA ACTUAL... 2025
 * **Lev Manovich** (1999) El lenguaje de los nuevos medios
 
 
-## Generaciones de la era digital
+# Generaciones de la era digital
 
 ![](https://mkt360grados.com/wp-content/uploads/2021/03/GENERACIONES-1.png)
 
@@ -40,7 +40,7 @@ Las 6 generaciones de la era digital: [Somos la generación de Internet](https:/
 
 
 
-## Volumen de datos digitales y consumo
+# Volumen de datos digitales y consumo
 
 Los datos de la Sociedad Digital [hábitos y consumo](https://www.ontsi.es/sites/ontsi/files/2020-11/InformeAnualLaSociedadEnRed2019Ed2020.pdf) (ontsi, 2024)
 * España es el quinto país de la UE con mejor conectividad
@@ -68,7 +68,7 @@ Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores
 
 
 
-## Consecuencias / Visiones
+# Consecuencias / Visiones
 
 > El mundo ya no es analógico, sino digital, y por tanto, debemos reflexionar sobre la diferencia que existe entre bits y átomos..."
 (Being Digital 1994, Nicholas Negroponte)
