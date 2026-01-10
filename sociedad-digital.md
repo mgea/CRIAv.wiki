@@ -78,7 +78,7 @@ Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores
 Citas: https://codepen.io/mediaUX/pen/GRabeQL
 
 
-> La **singularidad tecnológica** está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. (Ray Kurzweil) 
+> La **singularidad tecnológica** está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. [[Autores#Ray Kurzweil]]
   
 Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
 
