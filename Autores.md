@@ -45,7 +45,19 @@ Javier **Moreno** se pregunta **cómo el "mundo real" acabó convertido en big
 
 
 
-
-
-
 Moreno, J. (2022). _El hombre transparente: cómo el “mundo real” acabó convertido en big data_. Akal.
+
+
+
+# Ray Kurzweil
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Raymond_Kurzweil_Fantastic_Voyage.jpg/500px-Raymond_Kurzweil_Fantastic_Voyage.jpg" width="250">
+
+La singularidad tecnológica está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. [Autores#Ray Kurzweil](https://github.com/mgea/CRIAv/wiki/Autores#Ray-Kurzweil)
+
+Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [Ray Kurzweil](https://github.com/mgea/CRIAv/wiki/Ray-Kurzweil)
+
+Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
+
+
