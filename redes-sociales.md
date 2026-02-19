@@ -98,11 +98,11 @@ Comportamiento (de usuarios):
 
 
 
-## El dilema de las redes (Jeff Orlowski, 2020)
+## El dilema de las redes 
 
 El dilema de las redes sociales (The Social Dilemma) es un documental de Jeff Orlowski, donde muestra los efectos de los algoritmos que hay detrás de las RRSS como el botón "Me gusta" o el "scroll infinito", donde sus autores están arrepentidos de haber creado una maquinaria que ya no pueden controlar.
 
-<img src="![](https://www.thelemontreeeducation.com/wp-content/uploads/2020/10/redes-sociales-cambio-climatico-963x563.jpg" width="400">
+<img src="https://www.thelemontreeeducation.com/wp-content/uploads/2020/10/redes-sociales-cambio-climatico-963x563.jpg" width="400">
 
 Documental "El dilema de las redes" (Jeff Orlowski, 2020)
 
