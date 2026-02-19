@@ -110,3 +110,7 @@ Como estamos obligados a producir y consumir sin parar, el silencio y el aburrim
 - **Depresión y ansiedad** crónicas por la incapacidad de cumplir con los ideales autoimpuestos. 
 
 
+
+* Byung-Chul Han (2012) La sociedad del cansancio, Herder Editorial Marzo 2012
+
+
