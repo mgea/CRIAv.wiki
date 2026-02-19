@@ -98,6 +98,25 @@ Comportamiento (de usuarios):
 
 
 
+## El dilema de las redes (Jeff Orlowski, 2020)
+
+El dilema de las redes sociales (The Social Dilemma) es un documental de Jeff Orlowski, donde muestra los efectos de los algoritmos que hay detrás de las RRSS como el botón "Me gusta" o el "scroll infinito", donde sus autores están arrepentidos de haber creado una maquinaria que ya no pueden controlar.
+
+<img src="![](https://www.thelemontreeeducation.com/wp-content/uploads/2020/10/redes-sociales-cambio-climatico-963x563.jpg" width="400">
+
+Documental "El dilema de las redes" (Jeff Orlowski, 2020)
+
+* https://www.filmaffinity.com/es/film640069.html  
+* https://web.archive.org/web/20200919150329/https://www.youtube.com/watch?v=QEiRXsEqpCA 
+* https://youtu.be/QEiRXsEqpCA  
+
+* El **Botón "Me gusta" **(Like): Justin Rosenstein (Facebook 2007-2009). La **intención original:** Rosenstein buscaba una forma de "expandir la positividad" en la plataforma. Quería que los usuarios pudieran validar un pensamiento o una foto con un solo clic, sin tener que escribir un comentario corto como "Cool" o "Wow". **Actualmente** se ha convertido en una métrica de validación social que afectaría la salud mental de los adolescentes o que generaría una "economía de la atención" agresiva.
+
+
+* **El Scroll Infinito**: Aza Raskin para Twitter en 2006. La intención original era crear una experiencia de usuario fluida. Su idea era que, si el contenido no se terminaba, el usuario no debería tener que hacer clic en "página siguiente", eliminando la fricción de la navegación. La realidad actual: Raskin compara el scroll infinito con una "copa de vino que se rellena sola". Al no haber un final visual (una pausa), el cerebro no recibe la señal de "he terminado aquí", lo que anula nuestro autocontrol.
+
+
+
 ## Bibliografía
 
 * J. C. Camus (2009) **Tienes cinco segundos** CCBYNCSA http://www.tienes5segundos.cl/, enlace CCBYSA: https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15
