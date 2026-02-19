@@ -64,7 +64,7 @@ internet minute statistics - infographic|300
 
 Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores se van duplicando cada 2 años (su potencia de cálculo) 
 
-<img src="https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg" height="400" align="center"> <img src="https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg" height="400" align="center">
+<img src="https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg" width="400" > <img src="https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg" height="400" >
 
 
 
