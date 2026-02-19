@@ -110,10 +110,10 @@ Documental "El dilema de las redes" (Jeff Orlowski, 2020)
 * https://web.archive.org/web/20200919150329/https://www.youtube.com/watch?v=QEiRXsEqpCA 
 * https://youtu.be/QEiRXsEqpCA  
 
-* El **Botón "Me gusta" **(Like): Justin Rosenstein (Facebook 2007-2009). La **intención original:** Rosenstein buscaba una forma de "expandir la positividad" en la plataforma. Quería que los usuarios pudieran validar un pensamiento o una foto con un solo clic, sin tener que escribir un comentario corto como "Cool" o "Wow". **Actualmente** se ha convertido en una métrica de validación social que afectaría la salud mental de los adolescentes o que generaría una "economía de la atención" agresiva.
+* El **Botón "Me gusta"** (Like): Justin Rosenstein (Facebook 2007-2009). La **intención original:** Rosenstein buscaba una forma de "expandir la positividad" en la plataforma. Quería que los usuarios pudieran validar un pensamiento o una foto con un solo clic, sin tener que escribir un comentario corto como "Cool" o "Wow". **Actualmente** se ha convertido en una métrica de validación social que afectaría la salud mental de los adolescentes o que generaría una "economía de la atención" agresiva.
 
 
-* **El Scroll Infinito**: Aza Raskin para Twitter en 2006. La intención original era crear una experiencia de usuario fluida. Su idea era que, si el contenido no se terminaba, el usuario no debería tener que hacer clic en "página siguiente", eliminando la fricción de la navegación. La realidad actual: Raskin compara el scroll infinito con una "copa de vino que se rellena sola". Al no haber un final visual (una pausa), el cerebro no recibe la señal de "he terminado aquí", lo que anula nuestro autocontrol.
+* **El Scroll Infinito**: Aza Raskin para Twitter en 2006. La **intención original **era crear una experiencia de usuario fluida. Su idea era que, si el contenido no se terminaba, el usuario no debería tener que hacer clic en "página siguiente", eliminando la fricción de la navegación. La **realidad actual**: Raskin compara el scroll infinito con una "copa de vino que se rellena sola". Al no haber un final visual (una pausa), el cerebro no recibe la señal de "he terminado aquí", lo que anula nuestro autocontrol.
 
 
 
