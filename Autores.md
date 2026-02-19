@@ -99,7 +99,7 @@ Al creer que somos "libres" para alcanzar cualquier meta, nos convertimos en **o
 Han argumenta que el siglo XXI no sufre de ataques externos (bacterias o virus ideológicos), sino de un **exceso de positividad**. La hiperactividad, la hipercomunicación y el _multitasking_ eliminan la capacidad de contemplación y aburrimiento profundo, necesarios para la verdadera creatividad. Al estar atentos a todo (notificaciones, mensajes, videos), perdemos la **atención profunda**, que es la única capaz de generar arte, filosofía y pensamiento crítico.
 
 
-4. **El "Horror Vacui" **(Miedo al Vacío)
+4. **El "Horror Vacui"** (Miedo al Vacío)
 
 Como estamos obligados a producir y consumir sin parar, el silencio y el aburrimiento nos aterran. Las redes sociales llenan esos huecos, impidiendo que lleguemos al "aburrimiento profundo", que Han llama "el huevo espiritual del que nace el pájaro de la sabiduría".
 
