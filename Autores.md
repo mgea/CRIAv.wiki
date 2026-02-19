@@ -75,7 +75,7 @@ Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](htt
  <img src="https://herdereditorial.com/media/catalog/product/cache/589551660642d66c0b99985c8be7f916/9/7/9788425451447_1.jpg" height="200"> 
 
 
-Filósofo y ensayista, cuya obra más interesante es **"La sociedad del cansancio"**, que describe un cambio de paradigma en la era moderna: hemos pasado de una sociedad de la prohibición (donde el control era externo) a una sociedad del rendimiento**.
+Filósofo y ensayista, cuya obra más interesante es **"La sociedad del cansancio"**, que describe un cambio de paradigma en la era moderna: hemos pasado de una sociedad de la prohibición (donde el control era externo) a una **sociedad del rendimiento**.
 
 Algunos aspectos claves son: 
 1. **El Paso del "Deber" al "Poder"**
@@ -99,7 +99,7 @@ Al creer que somos "libres" para alcanzar cualquier meta, nos convertimos en **o
 Han argumenta que el siglo XXI no sufre de ataques externos (bacterias o virus ideológicos), sino de un **exceso de positividad**. La hiperactividad, la hipercomunicación y el _multitasking_ eliminan la capacidad de contemplación y aburrimiento profundo, necesarios para la verdadera creatividad. Al estar atentos a todo (notificaciones, mensajes, videos), perdemos la **atención profunda**, que es la única capaz de generar arte, filosofía y pensamiento crítico.
 
 
-4. El "Horror Vacui" (Miedo al Vacío)
+4. **El "Horror Vacui" **(Miedo al Vacío)
 
 Como estamos obligados a producir y consumir sin parar, el silencio y el aburrimiento nos aterran. Las redes sociales llenan esos huecos, impidiendo que lleguemos al "aburrimiento profundo", que Han llama "el huevo espiritual del que nace el pájaro de la sabiduría".
 
