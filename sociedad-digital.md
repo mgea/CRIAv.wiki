@@ -26,7 +26,8 @@ PANORAMA ACTUAL... 2025
 
 # Generaciones de la era digital
 
-![](https://mkt360grados.com/wp-content/uploads/2021/03/GENERACIONES-1.png)
+
+<img src="https://mkt360grados.com/wp-content/uploads/2021/03/GENERACIONES-1.png" height="400" align="center">
 
 Las 6 generaciones de la era digital: [Somos la generación de Internet](https://cdn5.icemd.com/app/uploads/2018/12/Estudio_6-generaciones-de-la-era-digital-.pdf) (icemd, 2017)
 * Generación Silenciosa (1925 y 1944)
@@ -62,27 +63,42 @@ Internet en un minuto: https://localiq.com/blog/what-happens-in-an-internet-minu
 internet minute statistics - infographic|300
 
 Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores se van duplicando cada 2 años (su potencia de cálculo) 
-<img src="https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg" width="400" align="center">
-
-![|250](https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg)
+<img src="https://i.ytimg.com/vi/yK9fvJ7Mmhg/maxresdefault.jpg" height="400" align="center"> <img src="https://filotecnologia.wordpress.com/wp-content/uploads/2015/04/se-cumplen-50-ac3b1os-de-una-ley-que-revolucionc3b3-la-tecnologc3ada-la-ley-de-moore.jpg" height="400" align="center">
 
 
 
 # Consecuencias / Visiones
 
+<img src="https://www.wobi.com/wp-content/uploads/2024/04/cuadrado_nicholas_negroponte.webp" height="200"> <img src="https://bibwp.ulpgc.es/bcsentrecorchetes/wp-content/uploads/2017/01/Zygmunt-Bauman-de-Jordi-Belver.jpg" height="200">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Raymond_Kurzweil_Fantastic_Voyage.jpg" height="200">  <img src="https://www.archisevillasiempreadelante.org/wp-content/uploads/2025/11/5fa43ab553d32-260x300.jpeg.webp" height="200"> 
+
+
+### Nicholas Negroponte, 1994 
+
 > El mundo ya no es analógico, sino digital, y por tanto, debemos reflexionar sobre la diferencia que existe entre bits y átomos..."
 (Being Digital 1994, Nicholas Negroponte)
+
+
+### Zygmunt Bauman , 2000
 
 > “**Modernidad líquida** representa la creciente convicción de que el cambio es lo único permanente y la única incerteza. La vida moderna puede adquirir diversas formas, pero lo que tiene en común es precisamente esa fragilidad, esa temporalidad, la vulnerabilidad y la inclinación al cambio constante” (Zygmunt Bauman , 1925)
 
 Citas: https://codepen.io/mediaUX/pen/GRabeQL
 
+### Ray Kurzweil, 2005
 
 > La **singularidad tecnológica** está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. [[Autores#Ray Kurzweil]]
   
 Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
 
 * Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
+
+### Byung-ChulHan, 2010 
+
+ 
+LA SOCIEDAD DEL CANSANCIO
+
+
 
 ## Referencias
 
