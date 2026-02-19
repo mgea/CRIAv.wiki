@@ -8,7 +8,7 @@ La sociedad-red ha creado nuevas formas de producción de contenidos y diferente
 
 * Experimento del Oráculo de Bacon http://oracleofbacon.org/ 
 
-![](https://oracleofbacon.org/images/bacon-graph.jpg)
+<img src="https://oracleofbacon.org/images/bacon-graph.jpg" width="400" align="center">
 
 De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales. 
 * Historia de [Six Degrees](https://www.bbc.com/mundo/noticias-48558989) 
