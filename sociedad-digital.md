@@ -98,7 +98,7 @@ Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](h
 ### Byung-ChulHan, 2010 
 
 
-Visión de [[La sociedad del cansancio]](https://github.com/mgea/CRIAv/wiki/Autores#byung-chul-han)
+Visión de [La sociedad del cansancio](https://github.com/mgea/CRIAv/wiki/Autores#byung-chul-han)
 
 
 
