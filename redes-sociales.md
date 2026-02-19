@@ -6,9 +6,9 @@ La sociedad-red ha creado nuevas formas de producción de contenidos y diferente
 
 * Concepto de conectividad: el experimento de Stanley Milgran [6 grados de separación](https://es.wikipedia.org/wiki/Seis_grados_de_separaci%C3%B3n) 
 
-* Experimento del Oráculo de Bacon http://oracleofbacon.org/ 
+* Experimento del Oráculo de Bacon http://oracleofbacon.org/ <br>
 
-<img src="https://oracleofbacon.org/images/bacon-graph.jpg" width="300" align="center">
+<img src="https://oracleofbacon.org/images/bacon-graph.jpg" width="300" align="center"> <br>
 
 De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales. 
 * Historia de [Six Degrees](https://www.bbc.com/mundo/noticias-48558989) 
