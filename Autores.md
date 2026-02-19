@@ -70,3 +70,11 @@ Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](h
 Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
 
 
+# Byung-Chul Han
+ <img src="https://www.archisevillasiempreadelante.org/wp-content/uploads/2025/11/5fa43ab553d32-260x300.jpeg.webp" height="200">  
+ <img src="https://herdereditorial.com/media/catalog/product/cache/589551660642d66c0b99985c8be7f916/9/7/9788425451447_1.jpg" height="200"> 
+
+
+Filósofo y ensayista, cuya obra más interesante es **"La sociedad del cansancio"**, que describe un cambio de paradigma en la era moderna: hemos pasado de una sociedad de la prohibición (donde el control era externo) a una sociedad del rendimiento**==.
+
+
