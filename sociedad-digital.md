@@ -12,10 +12,6 @@ PANORAMA ACTUAL... 2025
 
 [[consumo responsable]]
 
-Reflexiones:
-* [Zygmun Bauman](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Bauman.html)
-* [Pierre Lévy](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Levy.html)
-
 
 ### Pioneros y visionarios
 
@@ -81,6 +77,11 @@ Ley de Moore: Los procesadores optimizan su espacio  para almacenar transistores
 
 <img src="https://www.wobi.com/wp-content/uploads/2024/04/cuadrado_nicholas_negroponte.webp" height="200"> <img src="https://bibwp.ulpgc.es/bcsentrecorchetes/wp-content/uploads/2017/01/Zygmunt-Bauman-de-Jordi-Belver.jpg" height="200">
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Raymond_Kurzweil_Fantastic_Voyage.jpg" height="200">  <img src="https://www.archisevillasiempreadelante.org/wp-content/uploads/2025/11/5fa43ab553d32-260x300.jpeg.webp" height="200"> 
+
+Reflexiones:
+* [Zygmun Bauman](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Bauman.html)
+* [Nicholas Carr](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_NCarr.html)
+* [Pierre Lévy](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Levy.html)
 
 
 ### Nicholas Negroponte, 1994 
