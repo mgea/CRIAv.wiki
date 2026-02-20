@@ -47,9 +47,41 @@ En el caso de la IA (generativa), estamos en el mayor punto de hiperinflación d
 
 
 
-## La singularidad tecnológica 
+## Prompt engineering 
+
+La inteligencia artificial generativa (IA generativa) combina diferentes tipos de modelos computacionales (redes neuronales, NLP, reconocimiento de imágenes.. ) para crear ideas y contenidos nuevos, como conversaciones, historias, imágenes, videos y música a partir de un prompt (descripción en lenguaje natural) 
+
+El **modelo basado en prompts** debe contener: 
+
+* Instrucción - una tarea o instrucción específica que deseas que el modelo realice
+* Contexto - puede involucrar información externa o contexto adicional que puede dirigir al modelo a respuestas mejores
+* Datos de entrada - es la entrada o pregunta para la que nos interesa encontrar una respuesta
+* Indicador de salida - indica el tipo o formato de la salida
+
+![chatgpt cheatsheet](https://media.licdn.com/dms/image/v2/D5622AQESEUl5GudpwQ/feedshare-shrink_800/feedshare-shrink_800/0/1681763784695?e=2147483647&v=beta&t=gvBz0AN3VVLRJEMuF8FmHjQo8ZLgEcGDxvAkMcGc_2w)
+ 
 
 
+
+## Nano-Banana 
+
+
+
+## Character.ai 
+
+Creación de un personaje AI-chatbot: una IA conversacional con personalidad. https://character.ai/ 
+
+Es una plataforma basada en modelos de lenguaje (LLM) que permite a los usuarios interactuar con "personajes", está diseñado para la creación de personajes con un rol definido (roleplay), capaz de  adoptando una voz, un tono y una historia específica.
+
+Características: 
+
+* Está optimizada para la narrativa y el diálogo. Al crear un personaje, el usuario le da una "definición":
+* Identidad: "Eres Sherlock Holmes, eres deductivo, frío y usas palabras complejas".
+* Escenario: "Estamos en el Londres de 1890".
+* Memoria: El sistema intenta recordar el contexto de la historia que estás construyendo con él.
+ 
+
+Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
 
 
 
