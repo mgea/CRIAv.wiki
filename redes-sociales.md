@@ -60,7 +60,7 @@ Nueva forma de consumir y producir contenidos
 
 * Producción en RRSS: **#hashtag**
 
-  2015 [#tevi](https://www.lineazerometro.com/noticias/2015/1/13/llega-el-tevi-de-la-galera-de-magdalena)   
+  2015 [#tevi](https://www.codigonuevo.com/entretenimiento/tevi-querria-haberte-dicho-atrevido-hacerlo-IOCN124158)   
 
   2016 [#MannequinChallenge](https://web.archive.org/web/20161227200223/http://verne.elpais.com/verne/2016/11/18/articulo/1479466174_498582.html) 
 
