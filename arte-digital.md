@@ -26,13 +26,37 @@ Joan Foncuberta (2016) nos habla de el cambio que se ha producido en la fotograf
 
 ## Arte generativo
 
-El arte de código generativo es un buen ejemplo de "recreación paso paso de un algoritmo” o la síntesis de imágenes (generadas mediante modelos 3D)
+El arte generativo consiste en la creación mediante programación (https://www.freecodecamp.org/news/an-introduction-to-generative-art-what-it-is-and-how-you-make-it-b0b363b50a70/)
+
+El arte de código generativo es un buen ejemplo de "recreación paso paso de un algoritmo” o la síntesis de imágenes (generadas mediante modelos 3D). 
 
 <img src="https://ems.andrew.cmu.edu/2014_60210a/wp-content/uploads/2014/09/Screen-Shot-2014-09-09-at-7.57.57-PM.png" width="500">
 
-Interactive Mondrian Tutorial (Tom Pasquini) 
-https://openprocessing.org/sketch/843344/ 
+Interactive Mondrian Tutorial (Tom Pasquini)  https://openprocessing.org/sketch/843344/ 
+Usar processing para imitar a Piet Mondrian: https://generativeartistry.com/tutorials/piet-mondrian/
 
+Características : 
+
+* Randomness is crucial for creating generative art. The art should be different each time you run the generation script, so randomness is usually a large part of that.
+* Algorithms — Implementing an algorithm visually can often generate awesome art, for example, the binary tree above.
+* Geometry — Most generative art incorporates shapes, and the math from high school geometry class can aid in some really cool effects.
+
+Ejemplo de diseño generativo asistido: Generative interactive art: http://weavesilk.com/
+
+
+Herramientas para arte generativo:
+
+* Processing: https://processing.org/
+
+  * Sintaxis de processing: https://processing.org/reference/
+
+* P5.js https://editor.p5js.org/
+
+  * Código: https://editor.p5js.org/usalab/sketches/jM_uPPPVe
+
+Arte generativo para artistas: https://generativeartistry.com/
+
+Ejemplos arte generativo: https://codepen.io/tag/generative-art
 
 Bibliografía
 --------
