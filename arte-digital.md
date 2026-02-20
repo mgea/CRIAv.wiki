@@ -33,6 +33,7 @@ El arte de código generativo es un buen ejemplo de "recreación paso paso de un
 <img src="https://ems.andrew.cmu.edu/2014_60210a/wp-content/uploads/2014/09/Screen-Shot-2014-09-09-at-7.57.57-PM.png" width="500">
 
 Interactive Mondrian Tutorial (Tom Pasquini)  https://openprocessing.org/sketch/843344/ 
+
 Usar processing para imitar a Piet Mondrian: https://generativeartistry.com/tutorials/piet-mondrian/
 
 Características : 
