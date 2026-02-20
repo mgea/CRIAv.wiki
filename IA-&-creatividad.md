@@ -1,4 +1,4 @@
-# Uso de Herramientas de Inteligencia Artificial en ideación de proyectos
+## ¿Quién en el artista?
 
 Cuando hablamos de los últimos avances en la IA generativa, podemos encontrar muchas razones para explicar qué debería ser arte, y por consiguiente, quién debería ser el artista (la persona o una IA). 
 
