@@ -20,7 +20,7 @@ Margaret Boden [(Boden, 2011)](https://www.emerald.com/k/article-abstract/39/3/4
 indistinguishable from one produced by a human being and/or
 was seen as having as much aesthetic value as produced by a human being.
 
-Este concepto se ha usado para crear la prueba/test de Lovelace 2.0 (https://www.xataka.com/robotica-e-ia/test-turing-no-sirve-siete-pruebas-alternativas-para-comprobar-que-ia-no-humano) 
+Este concepto es muy similar al **test de Lovelace 2.0** de Mark Riedl (2001) y su versión 2.0 (2014) (https://www.xataka.com/robotica-e-ia/test-turing-no-sirve-siete-pruebas-alternativas-para-comprobar-que-ia-no-humano). Sin embargo, las IAs generativas actuales  [Stable Diffusion](https://www.xataka.com/robotica-e-ia/llega-stable-diffusion-2-0-sus-nuevas-opciones-para-generar-imagenes-ia-nos-dejan-boquiabiertos-que-nunca) o [ChatGPT](https://www.xataka.com/basics/chatgpt-que-como-usarlo-que-puedes-hacer-este-chat-inteligencia-artificial) son capaces de pasar el test con facilidad. 
 
 Sin embargo, el proceso creativo usando medios digitales cambia esa percepción, ya que se convierte en una secuencia de operaciones discretas con parámetros numéricos que se aplican sobre capas de software  (Photoshop, AfterEffects,....) 
 
@@ -38,9 +38,13 @@ Sin embargo, el proceso creativo usando medios digitales cambia esa percepción,
 
 
 
+## La singularidad tecnológica 
 
 
-## Referencias: 
+
+
+
+## Referencias: 
 
 * Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413,  https://www.emerald.com/k/issue/39/3
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
