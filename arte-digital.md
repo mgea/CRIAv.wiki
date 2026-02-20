@@ -67,6 +67,9 @@ J. Fontcuberta (2016) “La furia de las imágenes”, Ed. Galaxia Guttemberg 20
 
 J. M. Prada (2012) Prácticas artísticas e internet en la época de las redes sociales. Madrid: Akal [http://www.juanmartinprada.net/](http://www.juanmartinprada.net/)
 
+D. Shiffman (2012) The Nature of Code
+https://natureofcode.com/
+
 
 
 
