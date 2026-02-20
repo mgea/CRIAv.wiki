@@ -12,6 +12,11 @@ PANORAMA ACTUAL... 2025
 
 [[consumo responsable]]
 
+Reflexiones:
+* [Zygmun Bauman](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Bauman.html)
+* [Pierre Lévy](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Levy.html)
+
+
 ### Pioneros y visionarios
 
 * **Alan Turing** (1912-1954) creador de la máquina de Turing, precursor de las computadoras [¿quién era Alan Turing?](https://www.youtube.com/watch?v=Ja_keia1MO4) 
@@ -22,6 +27,9 @@ PANORAMA ACTUAL... 2025
 * * Creador de la primera página web: https://info.cern.ch/
 * * [TED Talk, The next Web, 2009](https://www.ted.com/talks/tim_berners_lee_the_next_web?subtitle=es)
 * **Lev Manovich** (1999) El lenguaje de los nuevos medios
+
+# 
+
 
 
 # Generaciones de la era digital
