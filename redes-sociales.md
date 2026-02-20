@@ -31,7 +31,7 @@ De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales.
 
 ## Identidad
 
-![](https://api.time.com/wp-content/uploads/2014/01/1101130520_600.jpg?quality=85&w=2400)
+<img src = "https://api.time.com/wp-content/uploads/2014/01/1101130520_600.jpg" height="400"> 
 
 * El "YO" como marca personal
 * Millennials: [The Me Me Me Generation](https://time.com/247/millennials-the-me-me-me-generation/) 
@@ -56,7 +56,7 @@ El nacimiento del **Prosumidor**
 
 Nueva forma de consumir y producir contenidos
 
-* **Selfie** - https://mgea.github.io/content/resources/Selfie.html
+* **Selfie** - https://mgea.github.io/PeriodismoMultimedia/content/resources/Selfie.html
 
 * Producción en RRSS: **#hashtag**
 
