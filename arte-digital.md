@@ -24,6 +24,15 @@ Joan Foncuberta (2016) nos habla de el cambio que se ha producido en la fotograf
 * **La fotografía se comparte**, no se posee. Circula y no es de nadie. Es lúdica, sobre todo.
 
 
+## Arte generativo
+
+El arte de código generativo es un buen ejemplo de "recreación paso paso de un algoritmo” o la síntesis de imágenes (generadas mediante modelos 3D)
+
+<img src="https://ems.andrew.cmu.edu/2014_60210a/wp-content/uploads/2014/09/Screen-Shot-2014-09-09-at-7.57.57-PM.png" width="500">
+
+Interactive Mondrian Tutorial (Tom Pasquini) 
+https://openprocessing.org/sketch/843344/ 
+
 
 Bibliografía
 --------
