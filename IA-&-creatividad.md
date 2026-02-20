@@ -35,6 +35,15 @@ Sin embargo, el proceso creativo usando medios digitales cambia esa percepción,
 
 <img src="https://www.ai4es.com/wp-content/uploads/hype-cycle-for-artificial-intelligence-2023.png" alt="AI Hypecycle" height="500">
 
+IA vista con el modelo de [Hype Cycle de Gadner](https://www.gartner.es/es/metodologias/hype-cycle) (representa las expectativas de una tecnología y la adopción real de la misma). 
+
+
+En el caso de la IA (generativa), estamos en el mayor punto de hiperinflación de expectativas.
+
+¿Es sólo una moda? ¿O es realmente un cambio de tendencia en la forma de relacionarnos con la información y en los procesos creativos?
+ https://www.gartner.com/en/articles/what-s-new-in-artificial-intelligence-from-the-2023-gartner-hype-cycle
+
+
 
 
 
