@@ -14,7 +14,7 @@ Test de Turing: [original de Alan Turing, 1950](https://es.wikipedia.org/wiki/Pr
 
 
 
-Margaret Boden (Boden, 2011) propone un test de Turing para la creatividad: 
+Margaret Boden [(Boden, 2011)](https://www.emerald.com/k/article-abstract/39/3/409/267353/The-Turing-test-and-artistic-creativity?redirectedFrom=fulltext)  propone un test de Turing para la creatividad: 
  
 > A program has to produce an artwork that is:
 indistinguishable from one produced by a human being and/or
@@ -42,6 +42,5 @@ Sin embargo, el proceso creativo usando medios digitales cambia esa percepción,
 
 ## Referencias: 
 
-* Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413, https://www.researchgate.net/publication/
-
+* Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413,  https://www.emerald.com/k/issue/39/3
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
