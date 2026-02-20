@@ -84,6 +84,19 @@ Características:
 Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
 
 
+## Google Labs AI Experiment
+
+https://labs.google/experiments
+
+Diferentes experimentos entre los que destacan: 
+- **Flow** - https://labs.google/flow/about 
+- **Whisk** A new experimental tool that lets you use images as prompts to visualize your ideas and tell your story. https://labs.google/fx/tools/whisk
+
+
+
+## Otras IA 
+
+
 
 ## Referencias: 
 
