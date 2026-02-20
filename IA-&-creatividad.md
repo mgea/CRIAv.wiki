@@ -40,5 +40,8 @@ Sin embargo, el proceso creativo usando medios digitales cambia esa percepción,
 
 
 
-Referencias: 
+## Referencias: 
+
+* Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413, https://www.researchgate.net/publication/
+
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
