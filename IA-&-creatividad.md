@@ -4,6 +4,11 @@ Cuando hablamos de los últimos avances en la IA generativa, podemos encontrar m
 
 Sin embargo, una muy buena pregunta para situar en contexto de lo que estamos hablando es hacer la pregunta en otro modo: **¿quien es un artista en la era del Software?** [(Manovich, 2022)](https://manovich.net/content/04-projects/181-artificial-aesthetics/artificial_aesthetics.chapter_2.pdf)
 
+
+![alt](https://www.art-madrid.com/image/R32rHbg5kebX3824i/0/AI.jpg)
+Foto: Pierre Fautrel, del colectivo Obvious, “Edmond de Bellamy”. Retrato creado con IA, 2018. (Imagen de Christie's), una de las primeras imágenes generadas con IA. 
+
+
 <br>
 
 ## Test de Turing para la creatividad
@@ -63,9 +68,6 @@ El **modelo basado en prompts** debe contener:
 
 
 
-## Nano-Banana 
-
-
 
 ## Character.ai 
 
@@ -83,18 +85,31 @@ Características:
 
 Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
 
+Otras alternativas es el uso de Character card con Silly Tavern (https://www.getmerlin.in/es/blogs/chatgpt-app/silly-tavern-ai-what-it-is) 
+
+## Generadores de imágenes 
+
+
+* Nano-Banana https://aistudio.google.com/models/gemini-2-5-flash-image
+
+* Craiyon (free) https://www.craiyon.com/ 
+
+* KREA.AI - generador de imágenes con posibilidiad de editar en tiempo real siguiendo indicaciones visuales https://www.krea.ai/realtime
+
+* AI Anime Generator - https://ai-anime-generator.com/
+
+
+
 
 ## Google Labs AI Experiment
 
 https://labs.google/experiments
 
 Diferentes experimentos entre los que destacan: 
-- **Flow** - https://labs.google/flow/about 
+
+- **Flow** - Crea vídeos cinematográficos, escenas e historias. https://labs.google/flow/about 
 - **Whisk** A new experimental tool that lets you use images as prompts to visualize your ideas and tell your story. https://labs.google/fx/tools/whisk
 
-
-
-## Otras IA 
 
 
 
@@ -102,3 +117,8 @@ Diferentes experimentos entre los que destacan:
 
 * Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413,  https://www.emerald.com/k/issue/39/3
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
+
+* ARTMADRID (2023) ARTE E INTELIGENCIA ARTIFICIAL: ¿EL FIN DE LA CREATIVIDAD HUMANA?
+12 abr 2023. https://www.art-madrid.com/es/post/arte-e-inteligencia-artificial-el-fin-de-la-creatividad-humana
+* Zambrano, Miguel (2025) El arte en la era de la Inteligencia Artificial explorando la intersección entre creatividad y tecnología.  Revista de Artes Visuales, ISSN-e 2448-6949, ISSN 2448-6930, Nº. 19, 2025 https://dialnet.unirioja.es/servlet/articulo?codigo=10005826
+* [Prompt Engineering Guide](https://www.promptingguide.ai/es) 
