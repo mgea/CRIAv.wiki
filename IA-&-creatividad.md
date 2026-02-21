@@ -5,7 +5,7 @@ Cuando hablamos de los últimos avances en la IA generativa, podemos encontrar m
 Sin embargo, una muy buena pregunta para situar en contexto de lo que estamos hablando es hacer la pregunta en otro modo: **¿quien es un artista en la era del Software?** [(Manovich, 2022)](https://manovich.net/content/04-projects/181-artificial-aesthetics/artificial_aesthetics.chapter_2.pdf)
 
 
-![alt](https://www.art-madrid.com/image/R32rHbg5kebX3824i/0/AI.jpg)
+<img src="https://www.art-madrid.com/image/R32rHbg5kebX3824i/0/AI.jpg" width="400"> 
 
 > Foto: Pierre Fautrel, del colectivo Obvious, “Edmond de Bellamy”. Retrato creado con IA, 2018. (Imagen de Christie's), una de las primeras imágenes generadas con IA. Fue la primera obra de arte creada con inteligencia artificial vendida en una casa de subastas tradicional (Christie’s), alcanzando el sorprendente precio de 432,500 dólares.
 
@@ -85,6 +85,21 @@ Características:
  
 
 Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
+
+Información de cómo generar personajes: https://medium.com/@adlerai/creating-a-character-ai-character-profile-5d50d2007a7f
+
+Contenido del personaje: 
+
+  * Nombre 
+  * Eslogan: 
+    Expresión, caracter 
+  * Short Description:
+    Cómo se definiría a sí mismo tu personaje
+  * Saludos 
+    Cómo iniciar una conversación
+  * Definición
+    Indicar cómo se comportará tu chatbot y cómo responderá a los mensajes
+
 
 Otras alternativas es el uso de Character card con Silly Tavern (https://www.getmerlin.in/es/blogs/chatgpt-app/silly-tavern-ai-what-it-is) 
 
