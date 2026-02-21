@@ -6,7 +6,8 @@ Sin embargo, una muy buena pregunta para situar en contexto de lo que estamos ha
 
 
 ![alt](https://www.art-madrid.com/image/R32rHbg5kebX3824i/0/AI.jpg)
-Foto: Pierre Fautrel, del colectivo Obvious, “Edmond de Bellamy”. Retrato creado con IA, 2018. (Imagen de Christie's), una de las primeras imágenes generadas con IA. 
+
+> Foto: Pierre Fautrel, del colectivo Obvious, “Edmond de Bellamy”. Retrato creado con IA, 2018. (Imagen de Christie's), una de las primeras imágenes generadas con IA. Fue la primera obra de arte creada con inteligencia artificial vendida en una casa de subastas tradicional (Christie’s), alcanzando el sorprendente precio de 432,500 dólares.
 
 
 <br>
