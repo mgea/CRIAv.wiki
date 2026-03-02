@@ -94,6 +94,8 @@ Reflexiones:
 
 > “**Modernidad líquida** representa la creciente convicción de que el cambio es lo único permanente y la única incerteza. La vida moderna puede adquirir diversas formas, pero lo que tiene en común es precisamente esa fragilidad, esa temporalidad, la vulnerabilidad y la inclinación al cambio constante” (Zygmunt Bauman , 1925)
 
+> "**Vivimos en dos mundos paralelos y diferentes**: el online y el offline. Hemos llegado a un punto en el que pasamos más tiempo frente a pantallas que frente a otras personas y eso tiene efectos perturbadores que no solemos percibir" (Zygmunt Bauman , 1925)
+
 Citas: https://codepen.io/mediaUX/pen/GRabeQL
 
 ### Ray Kurzweil, 2005
