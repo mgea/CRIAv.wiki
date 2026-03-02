@@ -110,6 +110,12 @@ Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](h
 Visión de [La sociedad del cansancio](https://github.com/mgea/CRIAv/wiki/Autores#byung-chul-han)
 
 
+### M. Gea,  2024 
+
+
+[Bienvenidos al Mundo Imaginado](https://mgea.github.io/CCpapers/#/bienvenidos_imagina/)
+
+
 
 ## Referencias
 
