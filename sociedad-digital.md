@@ -24,7 +24,17 @@ PANORAMA ACTUAL... 2025
 * * [TED Talk, The next Web, 2009](https://www.ted.com/talks/tim_berners_lee_the_next_web?subtitle=es)
 * **Lev Manovich** (1999) El lenguaje de los nuevos medios
 
-# 
+
+
+### Silicon Valley, la cuna de la revolución tecnológica 
+
+La zona de Palo Alto en California es el lugar donde surge Silicon Valley. Ahí aparecen  gran cantidad de startups y empresas puntocom alrededor de las pioneras Facebook, Apple o Google, con la Universidad de Stanford. 
+
+* [Historia de Silicon Valley](https://web.archive.org/web/20230328220044/https://hipertextual.com/2019/02/origen-historia-silicon-valley)
+* [Historia de Apple](https://web.archive.org/web/20210731193535/https://hipertextual.com/2016/04/apple-40-aniversario)
+* [Discurso Steve Jobs en la ceremonia de graduación de la Universidad de Stanford el 12 de junio 2005](https://www.youtube.com/watch?v=HHkJEz_HdTg)
+  
+<img src="https://web.archive.org/web/20230328220044im_/https://i0.wp.com/hipertextual.com/wp-content/uploads/2019/02/hipertextual-silicon-valley-antes-google-apple-microsoft-2019222832-700x467.jpg?resize=700%2C467&quality=50&strip=all&ssl=1" width="400px"><img src="https://web.archive.org/web/20210731193535im_/https://i2.wp.com/hipertextual.com/wp-content/uploads/2016/03/apple-garage-steve-jobs-wozniak.jpg?resize=610%2C407&ssl=1" width="400px">
 
 
 
@@ -102,20 +112,20 @@ Citas: https://codepen.io/mediaUX/pen/GRabeQL
 
 > La **singularidad tecnológica** está cerca, donde la inteligencia artificial superará a la inteligencia humana. Este es un hito crucial para la humanidad. [[Autores#Ray Kurzweil]]
   
-Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
+* Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [[Ray Kurzweil]]
 
 * Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
 
 ### Byung-ChulHan, 2010 
 
 
-Visión de [La sociedad del cansancio](https://github.com/mgea/CRIAv/wiki/Autores#byung-chul-han)
+* Visión de [La sociedad del cansancio](https://github.com/mgea/CRIAv/wiki/Autores#byung-chul-han)
 
 
 ### M. Gea,  2024 
 
 
-[Bienvenidos al Mundo Imaginado](https://mgea.github.io/CCpapers/#/bienvenidos_imagina/)
+* [Bienvenidos al Mundo Imaginado](https://mgea.github.io/CCpapers/#/bienvenidos_imagina/)
 
 
 
