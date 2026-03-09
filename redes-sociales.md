@@ -90,6 +90,9 @@ Comportamiento (de usuarios):
 - [ ] Distracción [link](https://juanmanueltorres.com/consultoria-digital/distracciones-digitales/) 
 - [ ] Prosumidores 
 - [ ] Sobreexposición 
+  * Cibermendigas [link](https://www.latercera.com/tendencias/noticia/el-millonario-negocio-de-las-cibermendigas-las-streamers-que-transmiten-desde-barrios-ricos-y-nos-acercan-al-cyberpunk/SXHVNWSRG5AEXIRESE4ZRLWYBI/)
+  * Alteraciones cerebro en edad temprana[link](https://adiccionesconductuales.som360.org/es/entrevista/sobreexposicion-pantallas-provoca-alteraciones-cerebro)
+  * Acoso
 - [ ] Desinformación 
   * Trolls (2011- )    [link](https://protecciondatos-lopd.com/empresas/trolls-internet-tipos-trolling/)
   * Fake News (2016- )   [link](https://www.ifj.org/fileadmin/user_upload/Fake_News_-_FIP_AmLat.pdf)
