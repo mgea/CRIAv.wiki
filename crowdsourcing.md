@@ -50,7 +50,7 @@ Las primeras experiencias participativas en la red proceden del campo artístico
 
 Uso de estrategias colaborativas para potenciar la marca y sentido de pertenencia de la comunidad.
 
-![JonhyCashProject|150](https://camo.githubusercontent.com/2f523415a3c9f6f8dce38d67d647ec1c137bd0d17494f25e3c046301dbc7595f/68747470733a2f2f69302e77702e636f6d2f696d67732e68697065727465787475616c2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031302f31312f4a6f686e6e794361736850726f6a6563742e6a70673f6669743d343030253243333730267175616c6974793d35302673747269703d616c6c2673736c3d31)
+![JonhyCashProject|150](https://www.rockandrollarmy.com/magazine/wp-content/uploads/2010/04/johnny_cash_project.jpg)
 
 The JohnnyCashProject, Chris Milk 2012
 
@@ -92,6 +92,14 @@ Casos:
 
 * Goteo - https://www.goteo.org
 * KickStarter - https://www.kickstarter.com/projects/
+
+
+
+## Otras visiones: Cultura abierta
+
+* Cultura libre, Richard Stallman [Manifiesto GNU](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Stallman.html) 
+* [Open Culture](https://www.openculture.com/) 
+
 
 
 
