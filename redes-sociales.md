@@ -86,9 +86,9 @@ Nueva forma de consumir y producir contenidos
 
 Comportamiento (de usuarios):
 
-- [ ] Infoxicación
-- [ ] Distracción
-- [ ] Prosumidores
+- [ ] Infoxicación [link](https://mailrelay.com/es/glosario/infoxicacion/)
+- [ ] Distracción [link](https://juanmanueltorres.com/consultoria-digital/distracciones-digitales/) 
+- [ ] Prosumidores 
 - [ ] Sobreexposición 
 - [ ] Desinformación 
   * Trolls (2011- )    [link](https://protecciondatos-lopd.com/empresas/trolls-internet-tipos-trolling/)
