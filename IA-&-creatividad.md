@@ -83,6 +83,21 @@ Características:
 
 Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
 
+### Definición del personaje 
+(info: https://book.character.ai/character-book/character-attributes)
+
+Ejemplo de personaje: FedeCatBot -> https://character.ai/character/SP0I8maE/fede-cat-robot-photographer-filmmaker
+
+
+* Nombre 
+* Slogan: define la expresión (cita) popular 
+* Short Description:   Cómo se definiría a sí mismo tu personaje
+* Saludos/Starter: Hasta tres posibles modos de iniciar una conversación
+* Definición:  Indicar cómo se comportará tu chatbot y cómo responderá a los mensajes. Son bloques en los que se pueden añadir pares de ``{{char}}:`` y ``{{user}}:`` para preguntas/respuestas predeterminadas
+
+Se debe entrenar el personaje indicando si las respuestas son adecuadas (likes) o no. 
+
+
 
 ## Google Labs AI Experiment
 
