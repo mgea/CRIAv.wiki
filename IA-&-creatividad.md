@@ -1,4 +1,4 @@
-## ¿Quién en el artista?
+# ¿Quién en el artista?
 
 Cuando hablamos de los últimos avances en la IA generativa, podemos encontrar muchas razones para explicar qué debería ser arte, y por consiguiente, quién debería ser el artista (la persona o una IA). 
 
@@ -6,7 +6,7 @@ Sin embargo, una muy buena pregunta para situar en contexto de lo que estamos ha
 
 <br>
 
-## Test de Turing para la creatividad
+# Test de Turing para la creatividad
 
 Test de Turing: [original de Alan Turing, 1950](https://es.wikipedia.org/wiki/Prueba_de_Turing)
 
@@ -30,7 +30,7 @@ Sin embargo, el proceso creativo usando medios digitales cambia esa percepción,
 
 
 
-## AI Hypecycle 
+# AI Hypecycle 
 
 
 <img src="https://www.ai4es.com/wp-content/uploads/hype-cycle-for-artificial-intelligence-2023.png" alt="AI Hypecycle" height="500">
@@ -47,7 +47,7 @@ En el caso de la IA (generativa), estamos en el mayor punto de hiperinflación d
 
 
 
-## Prompt engineering 
+# Prompt engineering 
 
 La inteligencia artificial generativa (IA generativa) combina diferentes tipos de modelos computacionales (redes neuronales, NLP, reconocimiento de imágenes.. ) para crear ideas y contenidos nuevos, como conversaciones, historias, imágenes, videos y música a partir de un prompt (descripción en lenguaje natural) 
 
@@ -115,7 +115,7 @@ Diferentes experimentos entre los que destacan:
 
 
 
-## Referencias: 
+# Referencias: 
 
 * Boden, Margaret A. (2010) The Turing Test and Artistic Creativity. Kybernetes 39, no. 3 (2010): 409-413,  https://www.emerald.com/k/issue/39/3
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
