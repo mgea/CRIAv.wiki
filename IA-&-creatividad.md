@@ -126,7 +126,7 @@ Diferentes experimentos entre los que destacan:
 A continuación, se propone un flujo de pasos (como sugerencia) para la construcción de la narrativa
 * Creación del personaje 
 * (Guión) Contenido se puede crear con herramientas conversacionales Claude / ChatGPT  
-* Escenas: Storyboarder.io  (muy limitado en versión gratuita)
+* Escenas: Storyboarder.io  (muy limitado en versión gratuita) https://storyboarder.io/
 
 * Creación de narrativa sobre historias no lineales 
   * twine https://twinery.org/
