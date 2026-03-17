@@ -60,16 +60,28 @@ El **modelo basado en prompts** debe contener:
 
 ![chatgpt cheatsheet](https://media.licdn.com/dms/image/v2/D5622AQESEUl5GudpwQ/feedshare-shrink_800/feedshare-shrink_800/0/1681763784695?e=2147483647&v=beta&t=gvBz0AN3VVLRJEMuF8FmHjQo8ZLgEcGDxvAkMcGc_2w)
  
+<br> 
+
+<br>
+
+# Pasos en el proceso creativo del storytelling 
+
+A continuación, se propone un flujo de pasos (como sugerencia) para la construcción de la narrativa
+* Creación del personaje 
+* (Guión) Contenido se puede crear con herramientas conversacionales Claude / ChatGPT  
+* Escenas: Storyboarder.io 
+ 
+ 
 
 
-
-## Nano-Banana 
 
 
 
 ## Character.ai 
 
-Creación de un personaje AI-chatbot: una IA conversacional con personalidad. https://character.ai/ 
+Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. Permite la creación de un personaje AI-chatbot como una IA conversacional con personalidad. https://character.ai/ 
+
+Objetivo: creación de personaje y personalidad.
 
 Es una plataforma basada en modelos de lenguaje (LLM) que permite a los usuarios interactuar con "personajes", está diseñado para la creación de personajes con un rol definido (roleplay), capaz de  adoptando una voz, un tono y una historia específica.
 
@@ -80,8 +92,6 @@ Características:
 * Escenario: "Estamos en el Londres de 1890".
 * Memoria: El sistema intenta recordar el contexto de la historia que estás construyendo con él.
  
-
-Una de las mejores opciones es para crear personajes (characters) y ver cómo evolucionan. 
 
 ### Definición del personaje 
 (info: https://book.character.ai/character-book/character-attributes)
@@ -99,6 +109,19 @@ Se debe entrenar el personaje indicando si las respuestas son adecuadas (likes) 
 
 
 
+
+
+## Imágenes
+
+* Nano-Banana https://gemini.google/es/overview/image-generation/?hl=es-ES
+* Craiyon (free) https://www.craiyon.com/ 
+* Krea.AI (con apoyo de guías visuales) https://www.krea.ai/
+
+
+
+
+
+
 ## Google Labs AI Experiment
 
 https://labs.google/experiments
@@ -112,6 +135,7 @@ Diferentes experimentos entre los que destacan:
 
 
 ## Otras IA 
+
 
 
 
