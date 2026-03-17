@@ -62,19 +62,7 @@ El **modelo basado en prompts** debe contener:
  
 <br> 
 
-<br>
-
-# Pasos en el proceso creativo del storytelling 
-
-A continuación, se propone un flujo de pasos (como sugerencia) para la construcción de la narrativa
-* Creación del personaje 
-* (Guión) Contenido se puede crear con herramientas conversacionales Claude / ChatGPT  
-* Escenas: Storyboarder.io 
- 
- 
-
-
-
+# Herramientas IA para Storytelling
 
 
 ## Character.ai 
@@ -131,6 +119,29 @@ Diferentes experimentos entre los que destacan:
 - **Whisk** A new experimental tool that lets you use images as prompts to visualize your ideas and tell your story. https://labs.google/fx/tools/whisk
 
 -  Gemini Storybook (AI Gems) es una herramienta de Gemini-AI (agosto de 2025) diseñada para convertir cualquier idea, foto o recuerdo en un libro digital ilustrado y narrado. https://gemini.google.com/gem/storybook
+
+
+# Pasos en el proceso creativo del storytelling 
+
+A continuación, se propone un flujo de pasos (como sugerencia) para la construcción de la narrativa
+* Creación del personaje 
+* (Guión) Contenido se puede crear con herramientas conversacionales Claude / ChatGPT  
+* Escenas: Storyboarder.io  (muy limitado en versión gratuita)
+
+* Creación de narrativa sobre historias no lineales 
+  * twine https://twinery.org/
+  * Arcweave (limitación) https://arcweave.com/
+
+
+* Herramientas creación interactiva : 
+  * reveal.js
+  * Renp'y
+  * Godot
+
+ 
+
+
+
 
 
 
