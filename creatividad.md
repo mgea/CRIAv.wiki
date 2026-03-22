@@ -121,6 +121,31 @@ Es importante usar espacios de “aprendizaje” tipo sandbox como AppInventor, 
 ![](https://profuturo.education/wp-content/uploads/2021/02/18-12-2015-13-12-45-4-1.jpg)
 
 
+### Claves del enfoque de Resnick
+
+* Aprende haciendo (no solo pensando)
+* Equivocarse es parte del proceso
+* La creatividad es social
+* El juego no es pérdida de tiempo
+
+
+
+
+## Herramientas de apoyo al proceso creativo. 
+
+
+* Ideación / Imaginar. Herramientas de Brainstorming / What if... 
+  * Pensamiento visual (Miro)
+
+* Crear 
+  * Producir prototipo  
+
+
+* Compartir/ reflexionar 
+  * Publicar y Valorar (cuestionarios) 
+
+
+
 
 ## Valorar cuales de los siguientes métodos os pueden ser útiles: 
 
