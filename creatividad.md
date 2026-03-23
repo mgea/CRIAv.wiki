@@ -3,6 +3,7 @@
 > * Proceso Creativos (Graham Wallas) 
 > * Design thinking (Tim Brown)
 >   * Pensamiento de diseño 
+> * Pensamiento Lateral (De Bono) 
 > * Espiral de pensamiento creativo (Resnick)
 > * User Experience (LeanUX)
 
@@ -97,6 +98,9 @@ Proceso **LeanUX**:
 
 ![](https://cdn.vev.design/cdn-cgi/image/f=auto,q=82/private/R28FFoFvjqRkOSLAKU0meXkRuZV2/image/JrWmE8gU58.png)
 
+Técnicas: 
+
+
 
 
 
@@ -107,6 +111,28 @@ ref:
 
 <br>
 <br>
+
+
+## Pensamiento Lateral (De Bono) 
+
+El pensamiento lateral de Edward de Bono es una forma de pensar diseñada para salir de patrones habituales y generar ideas nuevas rompiendo la lógica tradicional.
+
+* No busca “la respuesta correcta”
+* Busca respuestas diferentes
+
+Herramientas claves de DE Bono: 
+
+
+* Los Seis Sombreros para Pensar: Técnica de gestión de equipos para evaluar problemas desde seis perspectivas distintas: hechos (blanco), emociones (rojo), riesgos (negro), beneficios (amarillo), creatividad (verde) y control del proceso (azul).
+* Provocación Operativa (PO): Consiste en formular afirmaciones absurdas o ilógicas para romper patrones de pensamiento y forzar la mente a salir de su zona de confort, generando nuevas ideas.
+* Inversión o Alteración: Cuestionar el estado actual de las cosas invirtiendo la situación para revelar vulnerabilidades no evidentes o nuevas oportunidades (ej. "¿Cómo podría causar este problema?" en lugar de "¿Cómo lo soluciono?").
+* Entrada Aleatoria (Random Entry): Utilizar una palabra o concepto al azar (de un diccionario, objeto cercano, etc.) y forzar una conexión con el problema actual para estimular la creatividad.
+
+Se puede complementar con estrategias ¿What if...?
+
+Ejemplo: Chatea con [IluminaBOT](https://character.ai/chat/oIUtBaYljEbVVYcgLirLH6IqPQQo0CgXSWe4Ml0JO0o) 
+
+
 
 ## Espiral de pensamiento creativo (Resnick)
 
@@ -166,4 +192,5 @@ Es importante usar espacios de “aprendizaje” tipo sandbox como AppInventor, 
 * Resnick, Mitch (2012). "**Enseñemos a los niños a codificar**". **TED talk** [https://www.ted.com/talks/mitch_resnick_let_s_teach_kids_to_code?language=es](https://www.ted.com/talks/mitch_resnick_let_s_teach_kids_to_code?language=es)
 * Resnick, Mitch (2007). "**Sembrando las semillas para una sociedad más creativa**" 2007, ISTE (International Society for Technology in Education) [https://web.media.mit.edu/~mres/papers/sowing-seeds-spanish-translation.pdf](https://web.media.mit.edu/~mres/papers/sowing-seeds-spanish-translation.pdf)
 
+* Pensamiento lateral y creatividad https://cei.es/pensamiento-lateral-y-creatividad/
 
