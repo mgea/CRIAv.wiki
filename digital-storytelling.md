@@ -5,7 +5,7 @@ Cada vez se publican más contenidos donde se propone una participación activa 
 
 Su uso empieza a ser fundamental para creación de historias narradas en formato multimedia, visualización de datos, etc. Pixar ofrece un curso gratuito de Storytelling a través de [Pixar - KhanAcademy](https://www.khanacademy.org/computing/pixar/storytelling/we-are-all-storytellers/v/storytelling-introb) 
 
-## Definición 
+# Definición 
 
 Storytelling es el arte de contar una historia. La creación y aprovechamiento de una atmósfera mágica a través del relato. Técnica que consiste en conectar con tus usuarios, ya sea a viva voz, por escrito, o a través de una historia con su personaje y su trama.
 
@@ -15,7 +15,7 @@ Storytelling es el arte de contar una historia. La creación y aprovechamiento d
 
 
 
-## Características 
+# Características 
 - Experiencia participativa: La narración requiere intervención del usuario/espectador. Modalidades 
 
 > Navegación/extractiva: hipertextual, órdenes, toma de decisiones
@@ -33,6 +33,8 @@ Es una EXPERIENCIA afectada por:
 
 - Enjoyment / Engagement. Curiosidad/ motivación por la historia + interés por participar 
 
+
+# Tipologías de digital Storytelling
 
 ##  Video interactivo
 
