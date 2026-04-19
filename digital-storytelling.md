@@ -67,13 +67,17 @@ Todas las tramas finalmente convergen al mismo final: un edificio en llamas.http
 
 * Ejemplo comercial en Netflix: Black Mirror: Bandersnatch (2018)
 
+
+
+![alt](https://upload.wikimedia.org/wikipedia/en/5/53/Black_mirror_bandersnatch_poster.jpg)
 Trailer:  https://www.netflix.com/es/title/80988062
 
 * Un programador cumple su sueño de llevar un libro a un videjuego.  En Bandersnatch, el espectador, toma decisiones que afectan la trama de la película.
 
 * Estas decisiones dan lugar a cinco posibles finales distintos. La película tiene una duración de entre 45 y 120 minutos. Si visionamos la película en un dispositivo que no permita la interactividad, tiene una duración de 90 minutos.
 
-![Bandernatch](https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg)
+<img src="[tu_imagen_url.png](https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg)" heigth="500">
+
 
 Explicación en: https://www.vulture.com/2018/12/black-mirror-bandersnatch-all-endings-explained.html
 
