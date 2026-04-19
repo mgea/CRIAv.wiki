@@ -56,8 +56,10 @@ Todas las tramas finalmente convergen al mismo final: un edificio en llamas.http
 * Ejemplos y herramientas: 
 
     * https://studioapp.eko.com/ 
-    * https://video.eko.com/shows/the-choice-is-yours/timeline/ 
-    * https://video.eko.com/shows/the-choice-is-yours/epic-night/ 
+    Info en :docubase: https://docubase.mit.edu/tools/eko/#
+    
+    ![thinking22](https://github.com/mgea/CRIAv/blob/main/imgs/eko-thinking22.png) (https://video.eko.com/v/Md4r5n)
+    ![VideoBob Lylan](https://cdn-p.smehost.net/sites/f6f0621f88184e56b557836255a6628a/wp-content/uploads/2013/11/131119_lars_screen-300x169.jpg) (https://video.bobdylan.com/)
 
 
 
