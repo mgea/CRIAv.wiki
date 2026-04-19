@@ -76,10 +76,6 @@ Como consecuencia: Se genera una estética de lo "típico" o lo "óptimo" según
 
 Los modelos de IA se entrenan con billones de datos preexistentes, su producción tiende hacia la norma estadística.
 
-El concepto: La IA no busca la "originalidad" en el sentido romántico, sino la "probabilidad".
-
-Consecuencia: Se genera una estética de lo "típico" o lo "óptimo" según los gustos masivos. Lo que vemos es una versión destilada de todo lo que la humanidad ha producido anteriormente.
-
 ![average](https://images.squarespace-cdn.com/content/v1/5e13762b05aeab4478a071d5/495db714-2e33-43a9-a869-df5ce4118b49/The+Age+of+Average_0006_People+-+Influencers.jpg)
 
   The age of average ([Alex Murrell](https://www.alexmurrell.co.uk/) https://www.alexmurrell.co.uk/articles/the-age-of-average
