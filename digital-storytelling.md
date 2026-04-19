@@ -16,17 +16,17 @@ Storytelling es el arte de contar una historia. La creación y aprovechamiento d
 
 
 # Características 
-- Experiencia participativa: La narración requiere intervención del usuario/espectador. Modalidades 
+- **Experiencia participativa**: La narración requiere intervención del usuario/espectador. Modalidades 
 
-> Navegación/extractiva: hipertextual, órdenes, toma de decisiones
-> 
-> Inmersiva: Entorno con apariencia y acciones intrínsecas  (Ryan 2001)
+  > Navegación/extractiva: hipertextual, órdenes, toma de decisiones
+  > 
+  > Inmersiva: Entorno con apariencia y acciones intrínsecas  (Ryan 2001)
 
-- Narración no lineal, ya que el usuario puede tomar  la iniciativa.
+- **Narración no lineal**, ya que el usuario puede tomar  la iniciativa.
 
-- Storytelling engine. Se requiere de un motor de desarrollo que permita elaborar la narración y facilita las acciones (hablar, moverse, etc.) 
+- **Storytelling engine**. Se requiere de un motor de desarrollo que permita elaborar la narración y facilita las acciones (hablar, moverse, etc.) 
 
-- Story. Personajes, narración, trama… Similar a una novela/film.
+- **Story**. Personajes, narración, trama… Similar a una novela/film.
 
 Es una EXPERIENCIA afectada por: 
 - Usabilidad del interfaz, de las instrucciones de uso, navegación, etc. 
@@ -34,10 +34,24 @@ Es una EXPERIENCIA afectada por:
 - Enjoyment / Engagement. Curiosidad/ motivación por la historia + interés por participar 
 
 
+EL DESAFIO DE LA COEXISTENCIA: La **paradoja narrrativa** [Miller14]: 
+* Control del autor: El creador quiere contar una historia coherente y emocionante.
+* Libertad del usuario: El jugador quiere sentir que tiene autonomía.
+   >  El creador debería construir un "patio de juegos" (game playground) con límites invisibles donde el usuario sienta libertad, pero la narrativa siga una estructura lógica diseñada por el autor. 
+
+
+
+
 # Tipologías de digital Storytelling
 
 ##  Video interactivo
 
+* Es una de las primeras experiencias de narrativa interactiva: **Kinoautomat** (Radúz Činčera, 1967): El primer video-interactivo dentro del Pabellón checoslovaco de la Expo1967 (Montreal). Instalación de un cine con butacas que contienen dos botones (rojo/verde). Un moderador solicita la participación del público en cada decision. Hay 5 plot points con dos posibles elecciones del público. 
+Todas las tramas finalmente convergen al mismo final: un edificio en llamas.https://monoskop.org/Kinoautomat
+
+    ![Kinoautomat](http://www.medienkunstnetz.de/assets/img/data/710/bild.jpg)
+
+    [Video](https://www.youtube.com/watch?v=B1guIujgzAI)
 
 ## i-docs 
 
