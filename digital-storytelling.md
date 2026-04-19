@@ -76,7 +76,7 @@ Trailer:  https://www.netflix.com/es/title/80988062
 
 * Estas decisiones dan lugar a cinco posibles finales distintos. La película tiene una duración de entre 45 y 120 minutos. Si visionamos la película en un dispositivo que no permita la interactividad, tiene una duración de 90 minutos.
 
-<img src="[tu_imagen_url.png](https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg)" heigth="500">
+<img src="https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg" heigth="500">
 
 
 Explicación en: https://www.vulture.com/2018/12/black-mirror-bandersnatch-all-endings-explained.html
