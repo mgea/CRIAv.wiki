@@ -76,16 +76,26 @@ Trailer:  https://www.netflix.com/es/title/80988062
 
 * Estas decisiones dan lugar a cinco posibles finales distintos. La película tiene una duración de entre 45 y 120 minutos. Si visionamos la película en un dispositivo que no permita la interactividad, tiene una duración de 90 minutos.
 
-<img src="https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg" width="400">
+<img src="https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg" width="600">
 
 
 Explicación en: https://www.vulture.com/2018/12/black-mirror-bandersnatch-all-endings-explained.html
 
 ## i-docs 
 
+El documental interactivo o i-doc, es una pieza audiovisual donde la narrativa es observada y manipulada a través de la experiencia del usuario. Los elementos del documental se encuentran presentes generalmente en páginas web o dispositivos multimedia como CD-DVD, y se combinan fragmentos audiovisuales del documental con infografías. Se puede profundizar en un tema de múltiples formas (cronológica, a través de los personajes, dirigido por los datos….) utilizando multimedia para narrar la historia (voces en off, mapas,…) Last Hijack narra la experiencia de secuestros de barcos en Somalia. Obtuvo Digital Emmy Award como Best Non Fiction production (2015). 
 
+* **Last Hijack**. Premio Documental Interactivo, 2015 http://lasthijack.submarinechannel.com/ 
+
+Hay tres niveles de interactividad en los i-doc: 
+* semi-cerrada (el usuario navega pero no cambia nada), 
+* semi-abierta (el usuario participa y toma decisiones pero no cambia la estructura del i-doc), 
+* abierta (el documental se adapta al usuario). Modos de interacción: hypertexto, conversacional, experiencial y participativa (Gaudenzi, 2013)
 
 ## Videojuegos 
+
+Los primeros videojuegos en década de 70-80 eran Arcades (disparos y plataformas),  y necesitaban plataformas dedicadas para su uso (Pong, PacMan…). 
+Una de las primeras narraciones interactivas más complejas basadas en el héroe, Dragon’s Lair (1983, Disney) usa animación de calidad en fragmentos de película que se almacena en LaserDisc y se convierten en los mas influyentes de este tiempo, con empresas pioneras como Namco y Atari. En 1978 apareció otro clásico: Space Invaders    
 
 ### Interactive Fiction
 
@@ -96,6 +106,31 @@ Explicación en: https://www.vulture.com/2018/12/black-mirror-bandersnatch-all-e
 
 ## Long-form Storytelling 
 
+Estilo de artículos (periodístico no-ficción) multimedia de larga extensión (1.000-20.000 palabras) con gran cantidad de contenido (interactivo). Se adapta su lectura a pantalla usando técnicas de scrolling para secuenciar el contenido (capítulos)
+
+* David Carr: Long-Form Journalism Finds a Home. March 27, 2011 NYT (https://www.nytimes.com/2011/03/28/business/media/28carr.html) 
+En modo digital, hay un espacio infinito, pero no se ha utilizado para crea contenido de formato largo. Unos redactores de Wired crearon The Atavist, un formato web para crear contenido de formato largo rico multimedia (2015). https://atavist.com/ 
+
+Claves:
+* Crear un contenido por el que el lector pudiera pagar un coste (económico)
+* Adaptar a nuevos dispositivos y forma de lectura (kindle, tablet)
+* Integrar medios para hacer una experiencia única 
+
+
+Ejemplos: 
+* New York Times Magazine. En Modo subscripción  http://www.nytimes.com/section/magazine 
+* Washington Post,  artículo The waypoint (The Washington Post, 2017) [HTML5] Historias de refugiados en Lesbos. Directores: Zoeann Murphy & Samuel Granados/The Washington Post Premios: 74th PhotoJournalism (POYI) Online Feature Story Editing, 2017. Premio: http://www.poyi.org/74/R26/index.php
+https://www.washingtonpost.com/graphics/world/lesbos/
+
+
+
 https://mgea.github.io/PeriodismoMultimedia/content/resources/storytelling.html
+
+
+## Herramientas
+
+* Twine (2009, http://twinery.org/)  herramienta (Win/Mac) para creación de historias no lineales basadas en hipertexto y apoyado por IF Technology Foundation. 
+
+* ArcWeave herramienta para diseño de narrativas interactivas de mod colaborativo para juegos. https://arcweave.com/
 
 
