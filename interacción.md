@@ -93,5 +93,42 @@ Herramientas prototipo:
 * [figma.com](http://figma.com/)
 
 
+# Elementos del Interfaz de Usuario
+
+## Componentes UI 
+
+Los componentes son elementos del interfaz que permiten la interacción con el usuario. Características de los widgets:  
+* Apariencia. Se representan mediante un icono/gráfico.  Debe facilitar el reconocimiento  cada elemento interactivo. 
+* Comportamiento. Indica la forma de interaccionar sobre el componente. Puede tener diferentes estados (reposo, seleccionado, desactivado, modo normal).
+* Acción. Debemos asociar un efecto cuando se actúa sobre el componente. Esta acción debe ser predecible.
+
+## Eventos 
+
+Un **evento** es un suceso significativo provocado (normalmente) por el usuario y que supone un cambio en el estado de algún componente (pulsación de un botón, movimiento del ratón, pulsar una tecla, etc.).
+
+Cada dispositivo posee una serie de eventos que se pueden disparar (por acción del usuario, por cambio en el sistema…).
+Ejemplo(*) Mouse: Presionar (onMouse Down/onclic), Soltar (onMouseUp), entrar/dentro (OnMouseOver), sobre (Mouse Within), salir (onMouseout). Se puede distinguir entre pulsar y soltar botón derecho o izdo. Todos estos eventos estarán referidos sobre un widget (un boton, una imagen, etc.)
+
+Para diseñar interfaz hay que identificar objetos que son manipulables (ventanas de diálogo, checkbox, sliders, botones, etc.)
+
+Pasos de la definición de la interacción: 
+
+* Identificar el evento al que se desea escuchar o atender. ¿qué va a suceder?, ¿a qué se va a responder? 
+
+* Identificar sobre qué objeto sucede ese evento (sobre un botón, una ventana…). ¿en qué objeto va a producir el evento?    (event listener) 
+
+* Asociar una acción que expresa el comportamiento deseado. Esta es la respuesta a la acción del usuario. ¿Qué hay que hacer cuando ocurra el evento? (event handler / callback)                                                                                          
+
+Normalmente existe un lenguaje (**script**) con sintaxis específica para describir la gestión de eventos (ActionScript, Lingo, Javascript…) 
+
+
+# Bibliografía
+
+* J. Sterne (2016) Fundamentos del diseño interactivo : principios y proceso que todo diseñador debe conocer. Ed. Bloomsbury FBA/7.055 STE fun
+* Y. Rogers; H. Sharp; J. Preece (2011) Interaction design: beyond human-computer interaction, 3rd Edition. John Wiley & Sons
+* M. Levin  (2014). Designing Multi-Device Experiences. An Ecosystem Approach to User Experiences Across Devices, O’Reilly Media,
+
+
+
 
 
