@@ -156,4 +156,5 @@ https://mgea.github.io/PeriodismoMultimedia/content/resources/storytelling.html
 
 * ArcWeave herramienta para diseño de narrativas interactivas de mod colaborativo para juegos. https://arcweave.com/
 
+* Ren'Py herramienta multiplataforma opensource  http://www.renpy.org/
 
