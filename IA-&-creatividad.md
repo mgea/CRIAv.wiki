@@ -62,7 +62,7 @@ Info: https://www.rtve.es/television/20230706/hatsune-miku-artista-pop-digital-c
 
 Para Lev Manovich, la inteligencia artificial no es solo una herramienta, sino un cambio de paradigma en la estética de la cultura de datos. En Manovich (2022)analiza cómo la IA redefine la creatividad y la percepción.
 
-![AI Aesthetic](https://manovich.net/thumbs/f240a03971e785694d298011d5f6457e.544.504.0.0.0.100.jpg?1774397804)
+![AI Aesthetic](https://github.com/mgea/CRIAv/blob/main/imgs/artificial-aesthetics-Manovich22.jpg)
 
 Los modelos de IA generativa (como Midjourney o ChatGPT) se entrenan con billones de imágenes y textos existentes. Esto crea una estética basada en el promedio. 
 
