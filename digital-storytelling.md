@@ -67,8 +67,6 @@ Todas las tramas finalmente convergen al mismo final: un edificio en llamas.http
 
 * Ejemplo comercial en Netflix: Black Mirror: Bandersnatch (2018)
 
-
-
 ![alt](https://upload.wikimedia.org/wikipedia/en/5/53/Black_mirror_bandersnatch_poster.jpg)
 Trailer:  https://www.netflix.com/es/title/80988062
 
@@ -99,10 +97,35 @@ Una de las primeras narraciones interactivas más complejas basadas en el héroe
 
 ### Interactive Fiction
 
+Las Interactive Fiction (IF), o Ficciones Interactivas, son narrativas donde el usuario influye en la historia mediante comandos de texto o decisiones lógicas. Básicamente, son historias donde el texto es el medio principal y la interacción es el motor.
+
+Existen dos tipos principales según cómo se interactúa con ellas:
+
+* Basadas en Analizador de Texto (Parser-based). Es el estilo clásico de los años 70 y 80. El jugador escribe comandos en lenguaje natural para interactuar con el mundo.
+
+  > Ejemplo: Escribes "abrir cofre" o "ir al norte". El reto: El usuario debe adivinar qué acciones son posibles, lo que genera una sensación de exploración y resolución de acertijos. 
+  > Referencia: Zork o ADVENT (Colossal Cave Adventure).
+
+* Basadas en Elecciones (Choice-based). Son la evolución moderna, similar a los libros de "Elige tu propia aventura". El usuario no escribe, sino que selecciona opciones hipervinculadas.
+
+  > Ejemplo: "Si decides entrar al bosque, haz clic aquí".
+
+Herramienta: 
+* Twine es la plataforma Open Source para crear este tipo de historias https://twinery.org/
+
 
 ### Novelas Visuales
 
 
+Las novelas visuales son un tipo de narración que permite visualizar la historia  y donde se permite participar al lector, tomando decisiones sobre la trama, lo que facilita tener varias alternativas de final.  La estructura de la narración son las conversaciones de los personajes que presentan múltiples historias y varios finales alternos. La interacción del lector se limita a pasar páginas, activar sonido y tomar decisiones del camino a seguir. Estas novelas son muy populares en Japón y es una evolución de los primeros juegos basados en aventuras conversacionales. 
+
+Las aventuras conversacionales (Interactive Fiction) son similares, ya que se narra al jugador lo que ocurre en las distintas escenas y permiten al jugador  introducir la acción a realizar. Organizan un concurso anual (IFCompetition) donde se puede explorar y votar las mejores narraciones de ficción. Uno de los juegos clásicos de IF es Zork (1977) 
+
+Herramientas: 
+
+* Ren'Py es una herramienta multiplataforma opensource que integra imagen y sonido para contar historias usando un sencillo lenguaje script basado en Python, y permite crear complejos comportamientos para desarrollo de juegos. Permite exportar a entornos Android. http://www.renpy.org
+
+  
 
 ## Long-form Storytelling 
 
