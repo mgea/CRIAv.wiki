@@ -52,7 +52,9 @@ El arte de código generativo es un buen ejemplo de "recreación paso paso de un
 * Interactive Mondrian Tutorial (Tom Pasquini)  https://openprocessing.org/sketch/843344/  
 
 
-< img src"https://estaticos-cdn.prensaiberica.es/clip/dd8963a2-fa8e-4ac4-8edf-f813236e510a_alta-libre-aspect-ratio_default_0.jpg" widht="400"> 
+![Miku](https://cdn.eventplanner.net/imgs/rt7499_will-you-book-world-stars-for-your-event-as-holograms-soon@2x.jpg)
+
+Info: https://www.rtve.es/television/20230706/hatsune-miku-artista-pop-digital-cazador-cerebros/2451876.shtml
 
 * Hatsune Miku (2007) 
 
