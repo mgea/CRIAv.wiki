@@ -103,8 +103,8 @@ Manovich ve a la IA no como algo ajeno, sino como una herramienta para el análi
 
 * Visibilización de patrones: La IA permite ver tendencias estéticas que antes eran invisibles para el ojo humano debido a la escala masiva de la producción digital (el "Big Data" de la cultura), como por ejemplo la popularización de [imágenes estilo Studio Ghibli gratuito](https://www.fotor.com/es/features/studio-ghibli-filter/)
 
+  ![Ghibli](https://postgrados.uandes.cl/content/uploads/image-13.png)
 
-![Ghibli](https://postgrados.uandes.cl/content/uploads/image-13.png)
 * Redefinición del estilo: El "estilo" deja de ser algo nebuloso y se convierte en un conjunto de vectores y datos que pueden ser replicados y mezclados.
 
 
