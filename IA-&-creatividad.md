@@ -44,13 +44,15 @@ En el caso de la IA (generativa), estamos en el mayor punto de hiperinflación d
  https://www.gartner.com/en/articles/what-s-new-in-artificial-intelligence-from-the-2023-gartner-hype-cycle
 
 
-# Creatividad algorítmica & modelada
+# Creatividad algorítmica & modelada
 
 El arte de código generativo es un buen ejemplo de "recreación paso paso de un algoritmo” o la síntesis de imágenes (generadas mediante modelos 3D)
 
-
+![alt](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQKfku0V-RuPvvYxo9BhIdj_FWZvVcwurJg&s)
 * Interactive Mondrian Tutorial (Tom Pasquini)  https://openprocessing.org/sketch/843344/  
 
+
+< img src"https://estaticos-cdn.prensaiberica.es/clip/dd8963a2-fa8e-4ac4-8edf-f813236e510a_alta-libre-aspect-ratio_default_0.jpg" widht="400"> 
 
 * Hatsune Miku (2007) 
 
