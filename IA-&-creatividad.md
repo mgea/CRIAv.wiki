@@ -93,6 +93,8 @@ Históricamente, el artista decidían cada detalle (color, composición, tono). 
 
 * **El "Gusto" algorítmico:** La IA comienza a definir qué es "bello" o "atractivo" basándose en métricas de compromiso (engagement), influyendo en cómo los humanos crean para ser vistos.
 
+![mujer latina belleza](https://files.factchequeado.com/factchequeado/uploads/2025/05/681b6b6b56314file-jpg.jpg)
+
 ## La IA como "Espejo" cultural 
 
 Manovich ve a la IA no como algo ajeno, sino como una herramienta para el análisis cultural masivo.
