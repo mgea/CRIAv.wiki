@@ -24,6 +24,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 
 * [[creatividad]]
 * [[digital storytelling]]
+* [[IA y creatividad]]
 * [[interacción]]
 
 
