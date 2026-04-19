@@ -79,11 +79,15 @@ Un **storyboard** es una narración gráfica de una historia en cuadros consecut
 
 El **esquema de navegación** permite usar el diseño interactivo de forma natural e intuitiva. Tiene influencias culturales y de experiencias previas. 
 
+https://adictosaltrabajo.com/2022/03/30/figma-la-solucion-definitiva-para-el-diseno-ui-ux/
+
 Las pantallas pequeñas (smartphones) obligan a scroll largo (infinito) Organización de contenido muy sencillo. Se puede usar para storytelling, creatividad, y navegación. Importancia de mecanismos para volver inicio
 
 Hay muchas herramientas para construcción de prototipos más o menos funcionales. EL objetivo principal es planificar y probar el diseño lo antes posible (aunque sea en papel)
 
-![navegación](https://adictosaltrabajo.com/2022/03/30/figma-la-solucion-definitiva-para-el-diseno-ui-ux/)
+![navegación](https://adictosaltrabajo.com/wp-content/uploads/2022/03/122780970_m-scaled.jpg)
+
+
 
 Objetivo de las herramientas: 
 * Orientado al diseño (bocetos)- cómo organizar espacio (layout) y contenido 
