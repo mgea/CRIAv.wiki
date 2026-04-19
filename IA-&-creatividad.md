@@ -213,3 +213,5 @@ A continuación, se propone un flujo de pasos (como sugerencia) para la construc
 * Manovich (2022) Artificial Aesthetics: Generative AI, art and visual media. http://manovich.net/index.php/projects/artificial-aesthetics 
 * Manovich & Arielli, 2021) Manovich, Lev; Arielli, Emanuele (2011) Artificial Aesthetics: A critical guide to AI, media and design. Online in manovich.net (http://manovich.net/index.php/projects/artificial-aesthetics)  
   BooK:  Emanuele Arielli, Lev Manovich (2025) Estética artificial IA generativa, arte y medios visuales, AKAL (https://www.akal.com/libro/estetica-artificial_54286/)
+
+* Alex Murrell (2024) The age of average https://www.alexmurrell.co.uk/articles/the-age-of-average 
