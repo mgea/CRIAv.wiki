@@ -44,10 +44,64 @@ En el caso de la IA (generativa), estamos en el mayor punto de hiperinflación d
  https://www.gartner.com/en/articles/what-s-new-in-artificial-intelligence-from-the-2023-gartner-hype-cycle
 
 
+# Creatividad algorítmica & modelada
 
+El arte de código generativo es un buen ejemplo de "recreación paso paso de un algoritmo” o la síntesis de imágenes (generadas mediante modelos 3D)
+
+
+* Interactive Mondrian Tutorial (Tom Pasquini)  https://openprocessing.org/sketch/843344/  
+
+
+* Hatsune Miku (2007) 
+
+# Estética AI (L. MAnovich)
+
+Para Lev Manovich, la inteligencia artificial no es solo una herramienta, sino un cambio de paradigma en la estética de la cultura de datos. En obras como AI Aesthetics (2018) y sus investigaciones sobre Cultural Analytics, Manovich analiza cómo la IA redefine la creatividad y la percepción.
+
+Los modelos de IA generativa (como Midjourney o ChatGPT) se entrenan con billones de imágenes y textos existentes. Esto crea una estética basada en el promedio. 
+
+## 1. La estética promedio
+
+EL concepto de la Estética promedio (the Aesthetics of the Average) se basa en su forma de concepción. Los modelos de IA se entrenan con billones de datos preexistentes, su producción tiende hacia la norma estadística.
+
+El concepto: La IA no busca la "originalidad" en el sentido romántico, sino la "probabilidad".
+
+Como consecuencia: Se genera una estética de lo "típico" o lo "óptimo" según los gustos masivos. Lo que vemos es una versión destilada de todo lo que la humanidad ha producido anteriormente.
+
+Los modelos de IA se entrenan con billones de datos preexistentes, su producción tiende hacia la norma estadística.
+
+El concepto: La IA no busca la "originalidad" en el sentido romántico, sino la "probabilidad".
+
+Consecuencia: Se genera una estética de lo "típico" o lo "óptimo" según los gustos masivos. Lo que vemos es una versión destilada de todo lo que la humanidad ha producido anteriormente.
+
+## 2 Curación  
+
+El papel del artista humano se desplaza. Se pasa de la "Creación" a la "Selección" (Curating) mediante la **navegación del Espacio Latente**. El artista ya no parte de una "hoja en blanco", sino que navega por el espacio latente (el mapa matemático de todas las posibilidades que la IA puede generar).
+
+El artista como curador: La creatividad ahora reside en la capacidad de elegir, filtrar y refinar los resultados de la IA. El prompting y la edición se vuelven las habilidades estéticas centrales.
+
+
+## 3 Automatización de las Decisiones Estéticas
+
+Históricamente, el artista decidían cada detalle (color, composición, tono). La IA automatiza estas decisiones basándose en patrones.
+
+* **Estética invisible**: Muchas decisiones estéticas ahora ocurren "bajo el capó" de algoritmos en redes sociales (filtros, sugerencias de edición).
+
+* **El "Gusto" algorítmico:** La IA comienza a definir qué es "bello" o "atractivo" basándose en métricas de compromiso (engagement), influyendo en cómo los humanos crean para ser vistos.
+
+## La IA como "Espejo" cultural 
+
+Manovich ve a la IA no como algo ajeno, sino como una herramienta para el análisis cultural masivo.
+
+* Visibilización de patrones: La IA permite ver tendencias estéticas que antes eran invisibles para el ojo humano debido a la escala masiva de la producción digital (el "Big Data" de la cultura), como por ejemplo la popularización de [imágenes estilo Studio Ghibli gratuito](https://www.fotor.com/es/features/studio-ghibli-filter/)
+
+* Redefinición del estilo: El "estilo" deja de ser algo nebuloso y se convierte en un conjunto de vectores y datos que pueden ser replicados y mezclados.
 
 
 # Prompt engineering 
+
+La forma de conunicación creativa cambia: pasamos del lienzo y el lápiz al **prompt**
+
 
 La inteligencia artificial generativa (IA generativa) combina diferentes tipos de modelos computacionales (redes neuronales, NLP, reconocimiento de imágenes.. ) para crear ideas y contenidos nuevos, como conversaciones, historias, imágenes, videos y música a partir de un prompt (descripción en lenguaje natural) 
 
@@ -104,9 +158,6 @@ Se debe entrenar el personaje indicando si las respuestas son adecuadas (likes) 
 * Nano-Banana https://gemini.google/es/overview/image-generation/?hl=es-ES
 * Craiyon (free) https://www.craiyon.com/ 
 * Krea.AI (con apoyo de guías visuales) https://www.krea.ai/
-
-
-
 
 
 
