@@ -83,7 +83,14 @@ Las pantallas pequeñas (smartphones) obligan a scroll largo (infinito) Organiza
 
 Hay muchas herramientas para construcción de prototipos más o menos funcionales. EL objetivo principal es planificar y probar el diseño lo antes posible (aunque sea en papel)
 
+Objetivo de las herramientas: 
+* Orientado al diseño (bocetos)- cómo organizar espacio (layout) y contenido 
+* funciones de navegación
+* Simulación 
 
+Herramientas prototipo: 
+- [proto.io](http://proto.io/) 
+* [figma.com](http://figma.com/)
 
 
 
