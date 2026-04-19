@@ -55,15 +55,31 @@ Todas las tramas finalmente convergen al mismo final: un edificio en llamas.http
 
 * Ejemplos y herramientas: 
 
-    * https://studioapp.eko.com/ 
+    * Interlude/**Eko Studio** - https://studioapp.eko.com/ 
+
     Info en :docubase: https://docubase.mit.edu/tools/eko/#
     
-    ![thinking22](https://github.com/mgea/CRIAv/blob/main/imgs/eko-thinking22.png) (https://video.eko.com/v/Md4r5n)
+    ![thinking22](https://github.com/mgea/CRIAv/blob/main/imgs/eko-thinking22.png)(https://video.eko.com/v/Md4r5n)
+
     ![VideoBob Lylan](https://cdn-p.smehost.net/sites/f6f0621f88184e56b557836255a6628a/wp-content/uploads/2013/11/131119_lars_screen-300x169.jpg) (https://video.bobdylan.com/)
 
+###  Video interactivo: Bandersnatch (2018)
 
+* Ejemplo comercial en Netflix: Black Mirror: Bandersnatch (2018)
+
+Trailer:  https://www.netflix.com/es/title/80988062
+
+* Un programador cumple su sueño de llevar un libro a un videjuego.  En Bandersnatch, el espectador, toma decisiones que afectan la trama de la película.
+
+* Estas decisiones dan lugar a cinco posibles finales distintos. La película tiene una duración de entre 45 y 120 minutos. Si visionamos la película en un dispositivo que no permita la interactividad, tiene una duración de 90 minutos.
+
+![Bandernatch](https://www.sopitas.com/wp-content/uploads/2019/01/diagrama-bandersnatch-1.jpg)
+
+Explicación en: https://www.vulture.com/2018/12/black-mirror-bandersnatch-all-endings-explained.html
 
 ## i-docs 
+
+
 
 ## Videojuegos 
 
