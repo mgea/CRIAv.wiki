@@ -33,7 +33,6 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 3B Arte digital. Narrativas interactivas. Mundos virtuales. Realidad aumentada. Formatos de entretenimiento digital 
 
 * [[arte digital]]
-* [[narrativas interactivas]]
 * [[realidad Extendida XR]] 
 * [[gaming]] 
 * [[transmedia]]
