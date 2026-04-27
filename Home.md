@@ -52,6 +52,7 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 ### Bibliografía y Recursos
 
 * [[Bibliografía]] 
+* [[Planificación]](https://github.com/mgea/CRIAv/blob/main/_Planning.md)
 
 
 
