@@ -11,6 +11,9 @@
 * Juegos con Ren’py: https://itch.io/games/genre-visual-novel/made-with-renpy
 
 
+
+
+
 ## Game Studies 
 
 Los juegos representan un paradigma donde converge aspectos lúdicos y narrativos (“ludología Vs narratología”)
@@ -20,6 +23,11 @@ Los juegos representan un paradigma donde converge aspectos lúdicos y narrativo
 * [narratólogos] enfocan sus esfuerzos al estudio de la narrativa en los video-juegos, aspecto que consideran el más importante al momento de analizar estas obras.
 
 Lo que tienen en común tanto las historias como los juegos (Aarseth, 12): World, Objects, Agents, Events
+
+Figuras relevantes: 
+
+* 
+
 
 Revista Game Studies: http://gamestudies.org/
 
