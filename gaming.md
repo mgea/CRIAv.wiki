@@ -40,6 +40,31 @@ Revista Game Studies: http://gamestudies.org/
 
 * Serious Games (gamificación)
 
+
+
+
+## Videjuegos y Arte  
+
+Los videojuegos son probablemente la forma de arte más completa y contemporánea en la actualidad, ya que 
+* Combinan imagen, sonido, narrativa y diseño
+* Generan emociones reales
+* Permiten interacción directa con la obra
+
+![Hollow Knight](https://upload.wikimedia.org/wikipedia/en/d/de/Hollow_Knight_2026_cover_art.jpg)
+
+Antecedentes:
+* 2011 el Tribunal Supremo de los Estados Unidos de América equiparó los videojuegos a otras expresiones artísticas tradicionales 
+* 2012, el MOMA adquiere juegos como obras de arte y exposición “The Art of Video Games“ sobre la evolución artística experimentada 
+
+
+
+Ref: C. Jewell (2012) Los videojuegos: arte del siglo XXI. Comunicaciones (OMPI) https://www.wipo.int/es/web/wipo-magazine/articles/video-games-21st-century-art-38176 
+
+
+
+
+
+
 ## Ref: 
 
 * http://www.aevi.org.es/la-industria-del-videojuego/en-espana/  Fuente: Expansion (2017) http://www.expansion.com/economia-digital/companias/2017/08/26/5996fc9722601d6d3b8b4598.html
