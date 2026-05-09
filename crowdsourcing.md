@@ -76,6 +76,15 @@ https://www.youtube.com/user/lifeinaday
 * Life in a day 2020 - https://www.youtube.com/watch?v=XKitnf6CNLo
 
 
+###  Fandom
+
+Comunidad de fans que organizan contenidos de series, películas y juegos en torno a una wiki. Representan el paso del consumidor pasivo al "prosumidor" apasionado que no solo consume una obra, sino que la expande, la critica y la mantiene viva. (https://about.fandom.com/es/about)
+
+### Github
+
+Colaboración por pares. GitHub es mucho más que un almacén de código; es la red social y plataforma de colaboración más grande del mundo para desarrolladores. https://www.github.com/
+
+
 
 ## Crowdfunding
 
