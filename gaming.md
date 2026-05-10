@@ -70,6 +70,16 @@ Ref: C. Jewell (2012) Los videojuegos: arte del siglo XXI. Comunicaciones (OMPI)
 
 
 
+## Herramientas desarrollo (game engine)
+
+Game engine más usados para el desarrollo de juegos (2D/3D)
+Importancia del lenguaje de script y ayudas para diseño (asistentes)
+
+* Unity - Multiplataforma, Scripts - C#, 2D/3D Free para NC. https://unity3d.com/es/
+* Unreal Engine - Multiplataforma, Scripts - C++, Blueprint, 2D/3D Free % comisión ventas https://www.unrealengine.com
+* Godot - Multiplataforma, Scripts 2D/3D, GDscript, VisualScript C# Free. https://godotengine.org/ 
+* Ren`Py  - Específica: Novela Visual Python Free. http://www.renpy.org
+
 
 
 
