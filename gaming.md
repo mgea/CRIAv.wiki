@@ -36,17 +36,17 @@ Revista Game Studies: http://gamestudies.org/
 
 * **Plataformas** (platform). Cada plataforma representa alguna experiencia de juego que se debe superar.
 
-* Shooter FPS (First Person Games) el jugador observa el mundo desde la perspectiva del personaje protagonista.
+* **Shooter FPS** (First Person Games) el jugador observa el mundo desde la perspectiva del personaje protagonista.
 
-* RPG (role-playing game,) un  jugador desempeñan un determinado rol con una historia profunda MMORPG (Massive Multiplayer Online RPG)
+* **RPG** (role-playing game,) un  jugador desempeñan un determinado rol con una historia profunda MMORPG (Massive Multiplayer Online RPG)
 
-* Aventuras (gráfica/conversacional) 
+* **Aventuras** (gráfica/conversacional) 
 
-* Sandbox (mundos abiertos) 
+* **Sandbox** (mundos abiertos) 
 
-* Novela Visual  (ejemplo Ren’Py)
+* **Novela Visual**  (ejemplo Ren’Py)
 
-* Serious Games (gamificación)
+* **Serious Games** (gamificación)
 
 
 
