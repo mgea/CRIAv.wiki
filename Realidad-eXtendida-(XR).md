@@ -1,4 +1,3 @@
-# XR (Realidad Extendida) 
 
 **Realidad eXtendida** (XR), es un concepto relativamente nuevo que actúa como paraguas que abarca diferentes conceptos relacionados con la creación de entornos generados por ordenador y que mezclan imágenes del mundo real con las imágenes sintéticas para crear experiencias inmersivas para el usuario. 
 
@@ -11,9 +10,9 @@ RX: Realidad eXtendida
 
 * Realidad Mixta
 
-* Realidad Aumentada
+## [[Realidad Aumentada (AR)]]
 
-* Realidad Virtual
+[[Realidad Virtual]] 
 
 * Grabación 360º y tours virtuales
 
