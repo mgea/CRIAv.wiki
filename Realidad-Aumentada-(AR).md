@@ -12,6 +12,23 @@ R. Azuma (1997) establece tres características del sistema para ser considerado
 
 ## Aplicaciones 
 
+### Evolución
+
+![](https://s3.amazonaws.com/user-media.venngage.com/444800-9117bc41b1c90dbc83897ee8c3be4114.png)
+
+
+
+
+
+
+![Augmented Reality Architecture](https://www.researchgate.net/publication/365329737/figure/fig2/AS:11431281096730467@1668258595786/Augmented-Reality-Architecture.png)
+Arquitectura de Realidad Aumentada
+
+Esquema de funcionamiento de un sistema de Realidad aumentada
+
+![](https://realidadaumentadacolombia.wordpress.com/wp-content/uploads/2013/03/12.jpg)
+
+
 
 
 
