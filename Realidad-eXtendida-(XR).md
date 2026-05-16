@@ -47,6 +47,13 @@
 ![xr](https://xrweb.network/img/use-cases-whole.png)
 
 
+
+## Evolución
+
+![](https://s3.amazonaws.com/user-media.venngage.com/444800-9117bc41b1c90dbc83897ee8c3be4114.png)
+
+
+
 ## WebXR
 
 Las aplicaciones basadas en XR Web (o WebXR) son experiencias de realidad aumentada, virtual o mixta que funcionan directamente en el navegador, sin instalar apps nativas.
