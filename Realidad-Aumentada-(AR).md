@@ -10,13 +10,6 @@ R. Azuma (1997) establece tres características del sistema para ser considerado
 
 "La Realidad Aumentada es una versión mejorada e interactiva de un entorno del mundo real que se logra a través de elementos visuales digitales, sonidos y otros estímulos sensoriales a través de la tecnología." (Microsoft Dynamics 365)
 
-## Aplicaciones 
-
-### Evolución
-
-![](https://s3.amazonaws.com/user-media.venngage.com/444800-9117bc41b1c90dbc83897ee8c3be4114.png)
-
-
 
 
 
