@@ -69,6 +69,19 @@ En la línea de Lev Manovich, la creatividad contemporánea está profundamente 
 ## ¿Cómo transforma la inteligencia artificial la creatividad audiovisual?
 
 
+## ¿Qué son las narrativas interactivas? (Interactive Storytelling y Chris Crawdford
+
+El término "**interactive storytelling**" surge en la década de los 70-80 de la mano de Chris Crawdford, que usa el término para referirse a la experiencia que es un **híbrido entre un video juego y una historia** (Crawdford, 2005-2015) 
+
+Desde la cinematografía  se ve el *interactive storytelling* como un tipo de cine, los creadores de juegos lo ven como una extensión de su campo, los científicos e ingenieros como parte de la inteligencia artificiall, mientras que los expertos en arte lo ven como una forma computacional de sus habillidades. 
+
+El interactive storytelling no es sólo medios digitales, sino que incluye otro tipo de fuentes creativas: juegos role play, teatro de improvisación, experiencias inmersivas, activismo y otros tipos de mecánicas colaborativas. Está relacionado con "inmersivo", "cross-media" o "trans-media"
+
+Constituye un nuevo campo que incluye diseño de videojuegos, RV, nuevos medios de film, creación de contenidos y una variedad de diseño de mundos narrativos. 
+
+Ref: Chris Crawford on Interactive Storytelling, New Riders, 2004. [link](https://ptgmedia.pearsoncmg.com/images/9780321864970/samplepages/0321864972.pdf) 
+Emily short - https://emshort.blog/how-to-play/writing-if/books-and-other-resources/chris-crawford-on-interactive-storytelling/
+
 
 ## ¿Qué significa “remix” en cultura digital?
 
@@ -76,7 +89,7 @@ En la línea de Lev Manovich, la creatividad contemporánea está profundamente 
 ## ¿Cómo se relacionan videojuegos y comunicación audiovisual?
 
 
-## ¿Qué es el periodismo inmersivo?
+## El periodismo inmersivo y Nonny de la Peña
 
 ## ¿Qué es la cultura abierta?
 
@@ -84,6 +97,8 @@ En la línea de Lev Manovich, la creatividad contemporánea está profundamente 
 
 
 ## Conceptos claves asociados
+
+
 
 # Conceptos clave asociados
 
