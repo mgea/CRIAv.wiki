@@ -8,7 +8,7 @@ Autores relevantes dentro de la Cultura Digital y la Creatividad de los Medios
 
 
 
-Una de las ideas centrales de Lev Manovich es el software cultural en obras como _El software toma el mando _y _los lenguajes de los nuevos medios_. 
+Una de las ideas centrales de Lev Manovich es el software cultural en obras como _El software toma el mando_ y _los lenguajes de los nuevos medios_. 
 
 Lev Manovich defiende que **el software ya no es solo una herramienta, sino el motor de nuestra sociedad**, algo que reconfigura cómo pensamos y creamos. Él mismo lo dice de forma muy clara: _"Bienvenidos al mundo del cambio permanente: el mundo que hoy por hoy no se define por pesadas maquinarias industriales que cambian muy de vez en cuando, sino por el software que se encuentra en un flujo permanente”_. La idea principal es que, en la cultura contemporánea, el software no es solo una herramienta técnica, sino el medio dominante de producción cultural.
 
