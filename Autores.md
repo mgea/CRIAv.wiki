@@ -47,6 +47,7 @@ software que podemos formular así:
 
 _Medio = algoritmos + una estructura de datos_
 
+<br>
 
 
 # Chris Crawford
@@ -92,8 +93,30 @@ producir experiencias emergentes. Por eso Crawford ve los videojuegos como una e
 
 El compromiso emocional cambia porque el usuario actúa, toma decisiones, asume consecuencias, y siente responsabilidad narrativa. La experiencia deja de ser observacional y pasa a ser experiencial.
 
+<br>
+
+# Nonny de la Peña 
 
 
+
+
+Nonny de la Peña es una periodista y investigadora considerada una de las pioneras del periodismo inmersivo y la aplicación de la realidad virtual (VR) en la comunicación de noticias.
+
+Se la conoce como la “madre del periodismo inmersivo” porque fue de las primeras en usar entornos virtuales para reconstruir eventos reales y hacer que el público los experimente “desde dentro”.
+
+Su trabajo marca un cambio clave en la cultura digital:
+
+* de informar → a simular experiencias informativas
+* de narrar → a “situar” al usuario dentro del acontecimiento
+
+En el periodismo tradicional el usuario observa la noticia desde fuera.
+
+En el periodismo inmersivo de de la Peña el usuario entra en la escena, percibe el entorno en 360°, y experimenta la narrativa como presencia. Esto introduce el concepto de **presencia digital**.
+
+
+
+
+<br>
 
 # Alessandro D'Amico
 
@@ -128,7 +151,8 @@ Puntos Clave del Análisis de D'Amico sobre Manovich
 > **D'Amico, A. (2014). Lev Manovich: “El software es el mensaje”. _Revista Anfibia_. [http://www.revistaanfibia.com/ensayo/lev-manovich-el-software-es-el-mensaje/](https://www.google.com/search?q=http://www.revistaanfibia.com/ensayo/lev-manovich-el-software-es-el-mensaje/)**
 > https://culturalmentedigitales.wordpress.com/2024/02/15/el-software-es-el-mensaje/
 
----
+
+<br>
 
 # Javier Moreno
 
@@ -145,6 +169,7 @@ Javier **Moreno** se pregunta **cómo el "mundo real" acabó convertido en big
 
 Moreno, J. (2022). _El hombre transparente: cómo el “mundo real” acabó convertido en big data_. Akal.
 
+<br>
 
 
 # Ray Kurzweil
@@ -160,6 +185,8 @@ La singularidad tecnológica está cerca, donde la inteligencia artificial super
 Sólo hay que echar un vistazo a las predicciones de [crecimiento exponencial](https://www.youtube.com/watch?v=IfbOyw3CT6A)de [Ray Kurzweil](https://github.com/mgea/CRIAv/wiki/Ray-Kurzweil)
 
 Predicciones: [2029: el año en que la IA alcanzará la inteligencia humana](https://www.infobae.com/tecno/2024/03/13/2029-el-ano-en-que-la-ia-alcanzara-la-inteligencia-humana/)
+
+<br>
 
 
 # Byung-Chul Han
