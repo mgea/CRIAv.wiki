@@ -113,7 +113,11 @@ En el periodismo tradicional el usuario observa la noticia desde fuera.
 
 En el periodismo inmersivo de de la Peña el usuario entra en la escena, percibe el entorno en 360°, y experimenta la narrativa como presencia. Esto introduce el concepto de **presencia digital**.
 
-
+ 
+Proyectos destacados: 
+* Project Syria, 2014. http://docubase.mit.edu/project/project-syria/  (youtube https://www.youtube.com/watch?v=Uuszow5giaQ)
+* Across the line, 2016, RV y Imágenes virtuales sobre el aborto en EEUU #AcrossTheLine http://www.acrossthelinevr.com/
+* Otros: https://knightlab.northwestern.edu/2020/05/11/9-important-VR-experiences-for-journalists-to-see/
 
 
 <br>
