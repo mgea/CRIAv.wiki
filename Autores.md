@@ -1,9 +1,101 @@
 Autores relevantes dentro de la Cultura Digital y la Creatividad de los Medios
 
 
+# Lev Manovich 
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Lev_Manovich_%E2%80%94_How_to_analyze_culture_using_social_networks.jpg/500px-Lev_Manovich_%E2%80%94_How_to_analyze_culture_using_social_networks.jpg" height="250"> 
+<img src="https://dialnet.unirioja.es/recursos/imagen?entidad=LIBRO&tipo_contenido=74&libro=869040" height="250"> 
+
+
+
+Una de las ideas centrales de Lev Manovich es el software cultural en obras como _El software toma el mando _y _los lenguajes de los nuevos medios_. 
+
+Lev Manovich defiende que **el software ya no es solo una herramienta, sino el motor de nuestra sociedad**, algo que reconfigura cómo pensamos y creamos. Él mismo lo dice de forma muy clara: _"Bienvenidos al mundo del cambio permanente: el mundo que hoy por hoy no se define por pesadas maquinarias industriales que cambian muy de vez en cuando, sino por el software que se encuentra en un flujo permanente”_. La idea principal es que, en la cultura contemporánea, el software no es solo una herramienta técnica, sino el medio dominante de producción cultural.
+
+
+El software cultural es el conjunto de programas, plataformas y sistemas digitales que hacen posible la creación, edición, distribución y consumo de cultura (editores de imagen y vídeo, motores de videojuegos, redes sociales, herramientas de diseño, inteligencia artificial, plataformas de publicación...)
+
+Manovich propone una idea fundamental: _la cultura digital no está formada por “medios” separados, sino por software que los unifica._
+
+
+
+
+Consecuencias del software cultural: 
+
+1. **La cultura se vuelve programable**
+
+La creación cultural depende de algoritmos, interfaces, bases de datos y sistemas automáticos.
+
+Esto permite la automatización creativa, generación de contenido, diseño interactivo.
+
+2. **El software moldea la creatividad**
+
+Las herramientas no son neutrales, determinan estilos, formatos, lenguajes visuales, modos de narrar...
+
+Por ejemplo: 
+* TikTok condiciona el ritmo audiovisual,
+* Figma condiciona el diseño de interfaces,
+* los motores 3D condicionan la estética visual.
+
+
+3. **De medios a software**
+
+Antes los medios eran independientes, cine, fotografía, televisión.. 
+
+Sin embargo ahora todos los medios se integran en software. Los nuevos medios se pueden plantear como un «medio» de
+software que podemos formular así:
+
+_Medio = algoritmos + una estructura de datos_
+
+
+
+# Chris Crawford
+
+<img src="https://clashofrealities.com/2021/wp-content/uploads/2021/06/ChrisCrawford-500x500.png" height="200">  
+<img src="https://www.peachpit.com/ShowCover.aspx?isbn=0321278909" height="200"> 
+
+Chris Crawford es una de las figuras fundamentales en la teoría del videojuego y de la narrativa interactiva. Desde los años ochenta defendió que los ordenadores no debían utilizarse únicamente para mostrar información o entretenimiento lineal, sino para crear experiencias interactivas donde el usuario participara activamente en el desarrollo de la historia.
+
+Su obra más conocida en este ámbito es:
+
+* Chris Crawford on Interactive Storytelling, New Riders, 2004. [link](https://ptgmedia.pearsoncmg.com/images/9780321864970/samplepages/0321864972.pdf) 
+>  Emily short - https://emshort.blog/how-to-play/writing-if/books-and-other-resources/chris-crawford-on-interactive-storytelling/
+
+El Interactive Storytelling (narrativa interactiva) es una forma de comunicación digital donde el usuario puede influir en:
+
+* el desarrollo de la historia,
+* las decisiones narrativas,
+* los personajes,
+* el orden de los acontecimientos,
+* e incluso el resultado final.
+
+A diferencia del cine o la literatura tradicional, aquí la experiencia no está completamente cerrada de antemano. Algunos aspectos claves son:
+
+
+1 **El usuario deja de ser espectador**
+
+* En los medios tradicionales: el público observa.
+* En narrativa interactiva: participa, decide, explora, modifica el relato.
+
+El usuario se convierte en agente activo dentro del sistema narrativo.
+
+2 **La narrativa interactiva es un sistema**
+
+Para Crawford, una historia interactiva no consiste solamente en añadir opciones o menús. Debe funcionar como un sistema dinámico compuesto por: personajes, reglas, estados, relaciones, decisiones, y consecuencias. Esto aproxima la narrativa al diseño de videojuegos y simulaciones.
+
+3 **Importancia de la simulación**
+
+La simulación es central en su pensamiento. El ordenador puede: generar comportamientos, reaccionar al usuario, modificar situaciones,
+producir experiencias emergentes. Por eso Crawford ve los videojuegos como una evolución natural del lenguaje audiovisual.
+
+4 **La interactividad genera nuevas emociones**
+
+El compromiso emocional cambia porque el usuario actúa, toma decisiones, asume consecuencias, y siente responsabilidad narrativa. La experiencia deja de ser observacional y pasa a ser experiencial.
+
+
+
 
 # Alessandro D'Amico
-
 
 
 <img src="https://s3.eu-west-2.amazonaws.com/marketors/images/qFJrG9QAO9A9FNveLRJQ-0180-heineken-together-2024-d-ay-1-180-1-s-quare-jpg" height="250"> 
