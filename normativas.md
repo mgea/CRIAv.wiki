@@ -1,3 +1,7 @@
+
+
+
+
 ## Derecho de Autor (copyright)
 
 * El Derecho de Autor es un conjunto de normas jurídicas que regulan el control al propietario a reproducir o permitir que  alguien más reproduzca los trabajos registrados como obra. Este derecho de copia (copyright) tiene una vigencia de aprox. 50-70 años asociada a su autor.
