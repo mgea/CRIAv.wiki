@@ -100,7 +100,7 @@ El compromiso emocional cambia porque el usuario actúa, toma decisiones, asume 
 <img src="https://clashofrealities.com/2022/wp-content/uploads/2020/10/Janet.Murray-330x330-2-500x500.jpg" height="200">  
 <img src="https://m.media-amazon.com/images/I/51+KOrseuXL._AC_UF350,350_QL50_.jpg" height="200"> 
 
-Investigadora pionera del MIT y Georgia Tech en analizar cómo los ordenadores podían convertirse en un nuevo medio narrativo comparable a la novela, cine o televisión. Su trabajo ayudó a definir campos como la narrativa interactiva, game studies, diseño de experiencias digitales, storytelling transmedia.
+Investigadora pionera del MIT y Georgia Tech en analizar cómo los ordenadores podían convertirse en un nuevo medio narrativo comparable a la novela, cine o televisión. Su trabajo ayudó a definir campos como la narrativa interactiva, game studies, diseño de experiencias digitales, storytelling transmedia. En su libro Hamlet on the Holodeck (1997) plantea una pregunta fundamental: ¿Puede el ordenador convertirse en un nuevo medio para contar historias?
 
 Ref: 
 * Murray, Janet H. Hamlet on the Holodeck: The Future of Narrative in Cyberspace. Cambridge, MA: MIT Press, 1997.
