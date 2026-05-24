@@ -96,6 +96,32 @@ Emily short - https://emshort.blog/how-to-play/writing-if/books-and-other-resour
 ## ¿Qué relación existe entre creatividad digital y cultura abierta?
 
 
+## Cita a autores destacados dentro del área de creatividad y cultura digital
+
+La creatividad audiovisual contemporánea combina:
+* narrativa,
+* medios digitales,
+* software,
+* interacción,
+* videojuegos,
+* IA,
+* diseño de experiencia,
+* y cultura participativa.
+
+Estos son algunos de los autores más importantes para entender ese ecosistema desde distintas perspectivas.
+
+* **Lev Manovich**, que nos habla del software cultural, nuevos medios, o la estética de la IA. Algunas de sus citas más importantes son: 
+  > **El software se ha convertido en nuestra interfaz con el mundo**==, con nuestra memoria y nuestra imaginación: un lenguaje universal que el mundo emplea para hablar y un motor universal que propulsa el mundo _(Manovich Lev, 2013) 
+* *Janet Murray* que nos habla de narrativa interactiva, inmersión, storytelling digital.
+* **Henry Jenkins**, que nos habla de narrativa transmedia, fandom, cultura participativa, y la convergencia mediática.
+* **Pierre Lévy**, que nos habla de inteligencia colectiva, cibercultura, conocimiento en red.
+
+Referencias: 
+ * Manovich, Lev. (2013). **El software toma el mando**, Editorial UOC.
+ * Revisar más [[Autores]]
+
+
+
 ## Conceptos claves asociados
 
 
