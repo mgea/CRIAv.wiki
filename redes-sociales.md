@@ -31,10 +31,10 @@ De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales.
 
 ## Identidad
 
-<img src = "https://api.time.com/wp-content/uploads/2014/01/1101130520_600.jpg" height="400"> 
+<img src = "https://content.time.com/time/daily/2013/1305/360_cover_0509.jpg" height="400"> 
 
 * El "YO" como marca personal
-* Millennials: [The Me Me Me Generation](https://time.com/247/millennials-the-me-me-me-generation/) 
+* Millennials: [The Me Me Me Generation](https://content.time.com/time/subscriber/article/0,33009,2143001,00.html) 
 * Del auge de los **memes**: [origen y evolucion](https://herdthinner.medium.com/the-origin-of-memes-from-humble-beginnings-to-internet-stardom-2e25643fe90d) a los **meme coins** [la meme culture](https://medium.com/@jesse-qin/from-memes-to-millions-what-trump-meme-coin-taught-me-about-meme-culture-9b050918352d)
 
 ![Doge](https://upload.wikimedia.org/wikipedia/en/5/5f/Original_Doge_meme.jpg)
@@ -50,6 +50,15 @@ El nacimiento del **Prosumidor**
 * Youtuber / Instagramer / Tiktoker
 * Influencer
 * Producción
+
+
+* softwarización de la **auto-representación** 
+
+Cada plataforma impone restricciones técnicas que determinan cómo puede manifestarse la identidad:
+  * **TikTok**: Vídeos de 15 a 180 segundos, formato vertical, música integrada. La identidad se construye mediante la performance audiovisual breve y el dominio de tendencias virales.
+  *  **LinkedIn**: Texto profesional, logros cuantificables, recomendaciones. La identidad se articula como un currículum narrativo optimizado para empleadores y contactos corporativos.
+  * **Instagram**: Imagen estática o carrusel, stories efímeras, estética visual cuidada. La identidad se expresa como curación visual de momentos y estilos de vida.
+
 
 ## Producción de contenidos
 
@@ -81,6 +90,8 @@ Nueva forma de consumir y producir contenidos
 
  - Tienes 5 Segundos (Juan Carlos Camus, 2009) http://tienes5segundos.cl/   
     > [link CCBYSA](https://libros.metabiblioteca.org/items/6946322d-9f1d-4fef-a75f-540493249e15)
+
+
 
 ## Consecuencias 
 
