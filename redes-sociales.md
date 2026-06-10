@@ -43,21 +43,25 @@ De **Six Degrees** a **TikTok**, una historia de 25 años de Redes Sociales.
   > "Like many Web 2.0 applications, memes diffuse from person to person, but shape and reflect general social mindsets" <br>
   > Limor Shifman ( Memes in Digital Culture, 2014 MIT Press)  [link](https://direct.mit.edu/books/book/2214/Memes-in-Digital-Culture)
 
-El nacimiento del **Prosumidor**  
+El nacimiento del **Prosumidor**:  
   * Concepto de la novela "the third wave” de Alvin Toffler [link](https://archive.org/details/the-third-wave-by-alvin-toffler-z-lib.org)
+
+
+La softwarización de la **auto-representación**:
+
+Cada plataforma impone restricciones técnicas que determinan cómo puede manifestarse la identidad:
+  * **TikTok**: Vídeos de 15 a 180 segundos, formato vertical, música integrada. La identidad se construye mediante la performance audiovisual breve y el dominio de tendencias virales.
+  *  **LinkedIn**: Texto profesional, logros cuantificables, recomendaciones. La identidad se articula como un currículum narrativo optimizado para empleadores y contactos corporativos.
+  * **Instagram**: Imagen estática o carrusel, stories efímeras, estética visual cuidada. La identidad se expresa como curación visual de momentos y estilos de vida.
+
+
+
 ## Nuevos trabajos
 * Community manager
 * Youtuber / Instagramer / Tiktoker
 * Influencer
 * Producción
 
-
-* softwarización de la **auto-representación** 
-
-Cada plataforma impone restricciones técnicas que determinan cómo puede manifestarse la identidad:
-  * **TikTok**: Vídeos de 15 a 180 segundos, formato vertical, música integrada. La identidad se construye mediante la performance audiovisual breve y el dominio de tendencias virales.
-  *  **LinkedIn**: Texto profesional, logros cuantificables, recomendaciones. La identidad se articula como un currículum narrativo optimizado para empleadores y contactos corporativos.
-  * **Instagram**: Imagen estática o carrusel, stories efímeras, estética visual cuidada. La identidad se expresa como curación visual de momentos y estilos de vida.
 
 
 ## Producción de contenidos
