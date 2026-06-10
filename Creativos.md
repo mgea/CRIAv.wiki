@@ -16,9 +16,8 @@ Trabajos destacados:
 
 # Chris Milk 
 
-<img src"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Chris_Milk_-_Headshot.jpg/250px-Chris_Milk_-_Headshot.jpg" widht="200">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Chris_Milk_-_Headshot.jpg/250px-Chris_Milk_-_Headshot.jpg" widht="200">
 
-Wikipedia: https://en.wikipedia.org/wiki/Chris_Milk
 
 Web: http://milk.co/
 
