@@ -46,6 +46,9 @@ Construcción de la Identidad digital y comunidades online. Creatividad y produc
 * [[licencias]]
 * [[industria contenidos digitales]] 
 
+<br>
+* [[autores]]
+* [[creativos]]
 
 
 ### Bibliografía y Recursos
