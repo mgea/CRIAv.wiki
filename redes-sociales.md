@@ -69,6 +69,8 @@ Cada plataforma impone restricciones técnicas que determinan cómo puede manife
 ## Producción de contenidos
 
 
+
+
 Nueva forma de consumir y producir contenidos
 
 * **Selfie** - https://mgea.github.io/PeriodismoMultimedia/content/resources/Selfie.html
