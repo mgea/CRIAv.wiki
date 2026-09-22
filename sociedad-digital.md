@@ -4,11 +4,23 @@
 
 PANORAMA ACTUAL... 2025
 
+**¿Qué entendemos por sociedad digital?**
+
+ La sociedad digital es una forma de organización social en la que las tecnologías de la información y la comunicación intervienen de manera significativa en la producción, circulación y consumo de información, así como en las relaciones personales, económicas y culturales.
+
+El concepto de sociedad-red, desarrollado por Manuel Castells, permite entender esta transformación: las redes de comunicación se convierten en estructuras fundamentales para organizar la actividad social. La conexión entre personas, instituciones y sistemas tecnológicos modifica la manera en que se comparte el conocimiento y se construye la cultura.
+
 > “Una sociedad red es aquella cuya estructura social  está compuesta de redes potenciadas por tecnologías digitales de la comunicación y la información basadas en la microelectrónica“ Manuel Castells, 2001
 
+La digitalización no consiste solamente en trasladar contenidos analógicos a formatos digitales. También implica nuevas formas de interacción, participación, distribución y creación.
+
 [We are social: 5 billion social media users](https://wearesocial.com/es/blog/2024/01/digital-2024-5-billiones-de-usuarios-en-social-media/) (We Are Social, 2024)
+
 * Los usuarios activos en redes sociales superado los 5.000 millones, 62,3% de la población mundial
 * Instagram es la RRSS favorita, y TikTok la que se pasa más tiempo conectado
+
+
+
 
 [[consumo responsable]]
 
@@ -37,6 +49,16 @@ La zona de Palo Alto en California es el lugar donde surge Silicon Valley. Ahí 
 <img src="https://web.archive.org/web/20230328220044im_/https://i0.wp.com/hipertextual.com/wp-content/uploads/2019/02/hipertextual-silicon-valley-antes-google-apple-microsoft-2019222832-700x467.jpg?resize=700%2C467&quality=50&strip=all&ssl=1" width="400px"><img src="https://web.archive.org/web/20210731193535im_/https://i2.wp.com/hipertextual.com/wp-content/uploads/2016/03/apple-garage-steve-jobs-wozniak.jpg?resize=610%2C407&ssl=1" width="400px">
 
 
+
+## Desafíos del  ecosistema digital:
+
+- La brecha digital: desigualdades en el acceso, las competencias y las oportunidades de participación.
+- La privacidad: gestión de los datos personales y de la información que compartimos.
+- La desinformación: circulación de contenidos engañosos o fuera de contexto.
+- La economía de la atención: competencia por el tiempo y la visibilidad de los usuarios.
+- La dependencia de plataformas: las reglas técnicas y comerciales condicionan qué contenidos pueden publicarse y cómo se distribuyen.
+
+Por tanto, comprender la sociedad digital exige combinar las competencias tecnológicas con una perspectiva social, cultural y crítica.
 
 # Generaciones de la era digital
 
