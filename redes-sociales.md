@@ -1,5 +1,7 @@
 (1B-2 RRSS: Identidad, y producción sobre redes sociales)
 
+[<- Volver al menu](https://github.com/mgea/CRIAv/wiki)
+
 La sociedad-red ha creado nuevas formas de producción de contenidos y diferente forma de consumirlos.
 
 ## Historia 
@@ -50,9 +52,9 @@ El nacimiento del **Prosumidor**:
 La softwarización de la **auto-representación**:
 
 Cada plataforma impone restricciones técnicas que determinan cómo puede manifestarse la identidad:
-  * **TikTok**: Vídeos de 15 a 180 segundos, formato vertical, música integrada. La identidad se construye mediante la performance audiovisual breve y el dominio de tendencias virales.
-  *  **LinkedIn**: Texto profesional, logros cuantificables, recomendaciones. La identidad se articula como un currículum narrativo optimizado para empleadores y contactos corporativos.
-  * **Instagram**: Imagen estática o carrusel, stories efímeras, estética visual cuidada. La identidad se expresa como curación visual de momentos y estilos de vida.
+  * **TikTok**: Vídeos de 15 a 180 segundos, formato vertical, música integrada. La identidad se construye mediante la performance audiovisual breve y el dominio de tendencias virales. identidad performativa
+  *  **LinkedIn**: Texto profesional, logros cuantificables, recomendaciones. La identidad se articula como un currículum narrativo optimizado para empleadores y contactos corporativos.  identidad profesional 
+  * **Instagram**: Imagen estática o carrusel, stories efímeras, estética visual cuidada. La identidad se expresa como curación visual de momentos y estilos de vida. identidad visual
 
 
 
@@ -72,6 +74,8 @@ Nueva forma de consumir y producir contenidos
 * **Selfie** - https://mgea.github.io/PeriodismoMultimedia/content/resources/Selfie.html
 
 * Producción en RRSS: **#hashtag**
+
+
 
   2015 [#tevi](https://www.codigonuevo.com/entretenimiento/tevi-querria-haberte-dicho-atrevido-hacerlo-IOCN124158)   
 
