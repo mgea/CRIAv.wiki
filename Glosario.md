@@ -1,4 +1,7 @@
-# Glosario 1B Sociedad digital / Cultura audiovisual
+Términos 
+
+
+## Sociedad digital / Cultura audiovisual
 
 
 Concepto | Definición
