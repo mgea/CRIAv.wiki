@@ -39,8 +39,8 @@ Proyectos destacados
 ----
 
 
-#Andrii Daniels 
-@ai_daniels
+# Andrii Daniels 
+[@ai_daniels](https://www.instagram.com/ai_daniels/) 
 
 Director y creador de contenido audiovisual conocido por producir cortometrajes y tráileres hiperrealistas generados enteramente con herramientas de **inteligencia artificial**. De origen ucraniano, ha creado remix de personajes para crear historias propias. Su éxito se ha viralizado por Internet con [Harry Potter and the Christmas Trap. Episode 1](https://www.instagram.com/p/DSX6zd2DIcr/) y [Harry Potter and the Christmas Trap. Episode 2](https://www.instagram.com/p/DSmlqa8DDuK/)
 
