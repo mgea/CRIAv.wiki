@@ -43,7 +43,7 @@ Proyectos destacados
 [@ai_daniels](https://www.instagram.com/ai_daniels/) 
 
 
-<img src="https://variety.com/wp-content/uploads/2026/01/IMG1012.jpg" width="200">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF32uRpc0Dqn6-HIAq_l_kcCefy62snmiY3kuTf2np3g&s" height="200">
 
 
 Director y creador de contenido audiovisual conocido por producir cortometrajes y tráileres hiperrealistas generados enteramente con herramientas de **inteligencia artificial**. De origen ucraniano, ha creado remix de personajes para crear historias propias. Su éxito se ha viralizado por Internet con [Harry Potter and the Christmas Trap. Episode 1](https://www.instagram.com/p/DSX6zd2DIcr/) y [Harry Potter and the Christmas Trap. Episode 2](https://www.instagram.com/p/DSmlqa8DDuK/)
