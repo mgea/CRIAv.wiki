@@ -80,6 +80,26 @@ Los modelos de IA se entrenan con billones de datos preexistentes, su producció
 
   The age of average ([Alex Murrell](https://www.alexmurrell.co.uk/) https://www.alexmurrell.co.uk/articles/the-age-of-average
 
+
+
+También incluye sesgos en la descripción de las personas: [factchequeando](https://factchequeado.com/teexplicamos/20250507/ia-imagenes-diversidad-latinos/) 
+
+
+## 2. Sesgos 
+
+La belleza, el género y la edad son algunas de las dimensiones sobre las cuales la inteligencia artificial generativa crea narrativas visuales que merecen ser analizadas con atención para evaluar si reflejan diversidad, y en muchos casos muestra un sesgo inherente
+
+caso de “mujer latina hermosa” en DALL-E 3 
+![mujer hermosa](https://files.factchequeado.com/factchequeado/uploads/2025/05/681b6b6b56314file-jpg.jpg)
+
+
+caso de “mujer latina hermosa” en  Midjourney
+
+![](https://files.factchequeado.com/factchequeado/uploads/2025/05/681b6bc57df572-jpg.jpg)
+
+Las mujeres retratadas por ambas herramientas presentan rasgos faciales simétricos y una piel tersa y sin imperfecciones. Todas tienen piel morena, cabello oscuro ondulado, labios definidos y ojos marrones.
+
+
 ## 2 Curación  
 
 El papel del artista humano se desplaza. Se pasa de la "Creación" a la "Selección" (Curating) mediante la **navegación del Espacio Latente**. El artista ya no parte de una "hoja en blanco", sino que navega por el espacio latente (el mapa matemático de todas las posibilidades que la IA puede generar).
